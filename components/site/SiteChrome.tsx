@@ -34,7 +34,7 @@ export function SiteHeader({ config, currentPath, strings }: { config: SiteConfi
   const fromRouter = usePathname();
   const pathname = currentPath ?? fromRouter ?? "/";
   const [open, setOpen] = useState(false);
-  const nav: { label: string; href: string }[] = config?.nav ?? [];
+  const nav: { label: string; href: string }[] = (config && config.nav) || [];
   const isActive = (href: string) => {
     const base = href.replace(/\/$/, "") || "/";
     return base === "/" ? pathname === "/" : pathname.startsWith(base);
@@ -97,7 +97,8 @@ export function SiteHeader({ config, currentPath, strings }: { config: SiteConfi
 }
 
 export function SiteFooter({ config }: { config: SiteConfigShape }) {
-  const groups: { title: string; links: { label: string; href: string }[] }[] = config?.footerGroups ?? [];
+  const groups: { title: string; links: { label: string; href: string }[] }[] =
+    (config && config.footerGroups) || [];
   return (
     <footer className="site-footer">
       <div className="wrap">
@@ -141,6 +142,7 @@ export default function SiteChrome({ config }: { config: SiteConfigShape }) {
       </a>
       <SiteHeader config={config} />
       <main id="main">{null}</main>
+      <SiteFooter config={config} />
     </>
   );
 }
