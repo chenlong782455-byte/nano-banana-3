@@ -1,1 +1,80 @@
-{}
+{
+  "/images/nb3-contact-sheet.png": {
+    "width": 1200,
+    "height": 800,
+    "variants": [
+      {
+        "src": "/images/derived/nb3-contact-sheet.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/nb3-contact-sheet.w960.avif",
+        "width": 960,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/nb3-contact-sheet.w480.webp",
+        "width": 480,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/nb3-contact-sheet.w960.webp",
+        "width": 960,
+        "format": "webp"
+      }
+    ]
+  },
+  "/images/nb3-creator-desk.png": {
+    "width": 1200,
+    "height": 1200,
+    "variants": [
+      {
+        "src": "/images/derived/nb3-creator-desk.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/nb3-creator-desk.w960.avif",
+        "width": 960,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/nb3-creator-desk.w480.webp",
+        "width": 480,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/nb3-creator-desk.w960.webp",
+        "width": 960,
+        "format": "webp"
+      }
+    ]
+  },
+  "/images/nb3-first-print.png": {
+    "width": 1200,
+    "height": 1200,
+    "variants": [
+      {
+        "src": "/images/derived/nb3-first-print.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/nb3-first-print.w960.avif",
+        "width": 960,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/nb3-first-print.w480.webp",
+        "width": 480,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/nb3-first-print.w960.webp",
+        "width": 960,
+        "format": "webp"
+      }
+    ]
+  }
+}

@@ -1,54 +1,80 @@
-// The words the site's own code writes, in every language the site serves.
-//
-// Page copy lives in content/*.json. Everything else a visitor reads comes
-// from here: a tool's labels, buttons, placeholders, progress and result
-// states, error messages and their fixes, aria-labels, the header's and the
-// footer's own words. A component never writes a sentence inline.
-//
-// How a page uses it: the page (a server component) knows its language
-// (the resolved locale's code, or siteConfig.language) and passes
-// `uiStringsFor(language)` to its "use client" tool as a prop; the tool
-// renders `t.someKey`. This module imports nothing, so a client component
-// that does import it ships only these strings, never lib/site-config.json.
-// A new language is then a data change: add its entry below and its pages
-// under /{code}/, and no component changes.
-//
-// The site's to write and extend: the starter ships it empty.
+// Nano Banana 3 — every word the site's own code writes for a visitor,
+// by key. The site is English-only: uiStringsFor returns the English map.
+// A client component never imports lib/site-config; pages pass these as props.
 
-/** Every string the site's code uses, in the primary language. */
-const primary = {
-  // toolStart: "Start",
-  // toolErrorTooLarge: "This file is over {limit}. Trim it or pick a smaller one.",
-} satisfies Record<string, string>;
+export interface ToolStrings {
+  benchLabel: string;
+  promptLabel: string;
+  promptPlaceholder: string;
+  promptHint: string;
+  ratioLabel: string;
+  progressLabel: string;
+  stages: string[];
+  notReadyLabel: string;
+  readyLabel: string;
+  busyLabel: string;
+  freeLine: string;
+  emptyText: string;
+  resultAlt: string;
+  resultCaption: string;
+  creditsLeft: string;
+  limitReached: string;
+  notConnected: string;
+  errorGeneric: string;
+  downloadLabel: string;
+  printNote: string;
+  waitOfferText: string;
+  waitOfferLink: string;
+  waitOfferHref: string;
+  dismissLabel: string;
+  captchaNote: string;
+  captchaFailed: string;
+}
 
-export type UiStringKey = keyof typeof primary;
-export type UiStrings = Record<UiStringKey, string>;
-
-/** Each secondary language, keyed by its locale code ("es", "pt"). Written
- * for that market, not translated word for word: its examples, units and
- * genres are the ones its visitors know. A key left out shows the primary
- * text, which QA reports on that locale's pages. */
-const translations: Record<string, Partial<UiStrings>> = {
+const toolStringsEn: ToolStrings = {
+  benchLabel: "Image generator bench",
+  promptLabel: "Describe the image",
+  promptPlaceholder:
+    "A whole roasted banana bread on a windowsill, morning light, 50mm photo",
+  promptHint: "a sentence of detail works better than a list of keywords",
+  ratioLabel: "Aspect ratio",
+  progressLabel: "Generation progress",
+  stages: [
+    "Reading your description…",
+    "Composing the image…",
+    "Rendering the final print…",
+  ],
+  notReadyLabel: "Describe the image first",
+  readyLabel: "Generate with Nano Banana 3",
+  busyLabel: "Generating…",
+  freeLine: "Your first image each day is free — 1 credit, no account.",
+  emptyText: "Your print appears here.",
+  resultAlt: "The image Nano Banana 3 generated from your prompt",
+  resultCaption: "Your print",
+  creditsLeft: "free images left today",
+  limitReached: "That was your free image for today. Pro adds 30 credits a month — or come back tomorrow.",
+  notConnected:
+    "Image generation is not connected yet — the site is waiting on its image API key. Nothing was charged.",
+  errorGeneric: "The image could not be generated. Try again in a moment.",
+  downloadLabel: "Download PNG",
+  printNote: "Prints are PNG, generated at 1K and deleted from the server once delivered.",
+  waitOfferText: "In a hurry?",
+  waitOfferLink: "Pro generates on the priority lane — $4.90 first month",
+  waitOfferHref: "/api/pay/checkout?plan=pro",
+  dismissLabel: "hide",
+  captchaNote: "Checking that you're a person…",
+  captchaFailed: "Please complete the quick human check, then try again.",
 };
 
-/** The strings of one language, the primary text filling any key it lacks. */
-export function uiStringsFor(language: string): UiStrings {
-  const code = (language || "").trim().toLowerCase();
-  const own = translations[code] ?? translations[code.split("-")[0]] ?? {};
-  return { ...primary, ...own } as UiStrings;
+const uiStrings = {
+  skipToContent: "Skip to content",
+  menuOpen: "Open menu",
+  menuClose: "Close menu",
+};
+
+export type UiStrings = typeof uiStrings;
+
+export function uiStringsFor(_language: string): UiStrings & { tool: ToolStrings } {
+  return { ...uiStrings, tool: toolStringsEn };
 }
 
-/** Fill "{name}" slots: formatMessage(t.toolErrorTooLarge, { limit: "50 MB" }). */
-export function formatMessage(template: string, values: Record<string, string | number>): string {
-  return template.replace(/\{(\w+)\}/g, (slot, name: string) => (name in values ? String(values[name]) : slot));
-}
-
-/** A number as this language writes it (1,234.5 or 1.234,5). */
-export function formatNumber(value: number, language: string, options?: Intl.NumberFormatOptions): string {
-  return new Intl.NumberFormat(language || "en", options).format(value);
-}
-
-/** A price in its own currency, as this language writes it (R$ 29,90, 9,99 €). */
-export function formatPrice(amount: number, currency: string, language: string): string {
-  return new Intl.NumberFormat(language || "en", { style: "currency", currency }).format(amount);
-}

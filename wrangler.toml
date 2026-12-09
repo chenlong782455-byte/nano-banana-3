@@ -21,6 +21,14 @@ binding = "CF_VERSION_METADATA"
 [vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-29b5d158-507-nano-banana-3.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+SHIPSITE_PROJECT_ID = "prj-29b5d158-507-nano-banana-3"
+TURNSTILE_SITE_KEY = "0x4AAAAAAGnE4G5EdnxQXTpv"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "nb3-production"
+database_id = "fb529264-8d5c-4766-9e8a-87cd4eccd563"
+migrations_dir = "migrations"
 
 [env.preview]
 name = "shipsite-site-prj-29b5d158-507-nano-banana-3-preview"
@@ -41,6 +49,15 @@ binding = "CF_VERSION_METADATA"
 [env.preview.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-29b5d158-507-nano-banana-3.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "preview"
+TURNSTILE_SITE_KEY = "0x4AAAAAAGnE4G5EdnxQXTpv"
+SHIPSITE_PROJECT_ID = "prj-29b5d158-507-nano-banana-3"
+STRIPE_INTRO_COUPON = "aBNOKvQd"
+
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "nb3-preview"
+database_id = "23cc7425-2017-4a3e-9c16-825c5d4bc305"
+migrations_dir = "migrations"
 
 [env.production]
 name = "shipsite-site-prj-29b5d158-507-nano-banana-3"
@@ -60,4 +77,13 @@ binding = "CF_VERSION_METADATA"
 
 [env.production.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-29b5d158-507-nano-banana-3.shipsite-preview.dev"
+TURNSTILE_SITE_KEY = "0x4AAAAAAGnE4G5EdnxQXTpv"
 SHIPSITE_ENVIRONMENT = "production"
+SHIPSITE_PROJECT_ID = "prj-29b5d158-507-nano-banana-3"
+STRIPE_INTRO_COUPON = "rq9maZzc"
+
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "nb3-production"
+database_id = "fb529264-8d5c-4766-9e8a-87cd4eccd563"
+migrations_dir = "migrations"

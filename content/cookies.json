@@ -1,24 +1,25 @@
 {
-  "title": "Cookie Notice – Nano Banana 3",
-  "description": "The cookies Nano Banana 3 uses, what each one does, and how to control them in your browser.",
-  "h1": "Cookie notice",
-  "heroText": "This site keeps cookies to a minimum: only what it needs to run.",
+  "title": "Cookie Policy — Nano Banana 3",
+  "description": "Cookie Policy for Nano Banana 3: data practices, commitments, and how to reach the operator.",
+  "h1": "Cookie Policy",
+  "heroText": "This page states the cookie policy for Nano Banana 3. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "cookies-we-use",
-      "title": "What we set and why",
-      "body": "The site sets essential cookies only: one to keep you signed in after you choose to sign in with Google, and one to remember your plan and credit state between visits. Without them, sign-in and paid plans cannot work. The site does not set advertising or analytics tracking cookies."
+      "id": "cookies",
+      "title": "Cookies",
+      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
     },
     {
-      "id": "controlling-cookies",
-      "title": "Controlling cookies",
-      "body": "You can clear or block cookies in your browser at any time; the site keeps working, you simply stay signed out. Questions about this notice go through the form on the [contact page](/contact/)."
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Cookie Notice – Nano Banana 3"
+    "name": "Cookie Policy",
+    "dateModified": "2026-12-09"
   }
 }

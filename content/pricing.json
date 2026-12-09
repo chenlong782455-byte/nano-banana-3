@@ -5,71 +5,9 @@
   "heroText": "",
   "ctas": [
     {
-      "label": "Sign in with Google",
-      "href": "/",
-      "primary": false,
-      "action": "google_login"
-    },
-    {
-      "label": "Start Pro – $4.90 first month",
-      "href": "/pricing/",
-      "primary": true,
-      "action": "checkout",
-      "product": "pro",
-      "provider": "stripe"
-    },
-    {
-      "label": "Get Pro yearly",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "pro-yearly",
-      "provider": "stripe"
-    },
-    {
-      "label": "Get Studio",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "studio",
-      "provider": "stripe"
-    },
-    {
-      "label": "Get Studio yearly",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "studio-yearly",
-      "provider": "stripe"
-    },
-    {
-      "label": "Buy Starter Pack",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "starter-pack",
-      "provider": "stripe"
-    },
-    {
-      "label": "Buy Plus Pack",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "plus-pack",
-      "provider": "stripe"
-    },
-    {
-      "label": "Buy Max Pack",
-      "href": "/pricing/",
-      "primary": false,
-      "action": "checkout",
-      "product": "max-pack",
-      "provider": "stripe"
-    },
-    {
       "label": "Generate an image free",
       "href": "/",
-      "primary": false
+      "primary": true
     }
   ],
   "sections": [
