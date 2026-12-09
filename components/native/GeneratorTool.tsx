@@ -138,6 +138,7 @@ export default function GeneratorTool({ strings }: { strings: ToolStrings }) {
           <textarea
             id="nb3-prompt"
             name="prompt"
+            data-tool-input="prompt"
             value={prompt}
             maxLength={600}
             onChange={(e) => setPrompt(e.target.value)}
@@ -150,7 +151,7 @@ export default function GeneratorTool({ strings }: { strings: ToolStrings }) {
         </div>
         <fieldset style={{ border: 0, padding: 0, margin: 0 }}>
           <legend className="field-label">{strings.ratioLabel}</legend>
-          <div className="ratio-row" role="radiogroup" aria-label={strings.ratioLabel}>
+          <div className="ratio-row" role="radiogroup" aria-label={strings.ratioLabel} data-tool-input="aspect-ratio">
             {RATIOS.map((r) => (
               <label className="ratio-chip" key={r}>
                 <input

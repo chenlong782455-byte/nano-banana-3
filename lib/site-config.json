@@ -6,915 +6,481 @@
   "language": "en",
   "locales": [],
   "routes": [
-  {
-    "path": "/",
-    "contentKey": "home",
-    "title": "Nano Banana 3 – Free No-Signup AI Image Generator",
-    "description": "Generate images with Nano Banana 3 free in your browser. No sign-up for your first image, pick an aspect ratio, and download the result.",
-    "index": true,
-    "canonical": "/",
-    "navLabel": "Generator",
-    "role": "tool",
-    "routeArchetype": "home_tool",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "46a6e44d4095ef554c65f7a795b7c2cfdf92cca7c6462a748673f3010c659576",
-    "requiredStates": [
-      "empty",
-      "selected_or_uploaded",
-      "processing",
-      "success",
-      "validation_error",
-      "runtime_error",
-      "reset"
-    ],
-    "requiredActions": [
-      "select_or_upload",
-      "preview_source",
-      "start_or_confirm_processing",
-      "preview_result",
-      "download",
-      "replace_or_reset"
-    ],
-    "copyContractRef": "copy:aa5a063fb6e02c71bee42be4f102b9994e5cdb498f1f0aa8438ecbde1a1899de",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-09"
-  },
-  {
-    "path": "/pricing/",
-    "contentKey": "pricing",
-    "title": "Nano Banana 3 Pricing – Free Daily Images, Pro & Packs",
-    "description": "Nano Banana 3 pricing: 1 free credit a day with no account, Pro from $4.90 for your first month, and one-time credit packs. Compare every plan before you pay.",
-    "index": true,
-    "canonical": "/pricing/",
-    "navLabel": "Pricing",
-    "role": "pricing",
-    "routeArchetype": "pricing",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/pricing/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "7f96e530e29cc9f13074c855d8ee579fa909fa2986505c8469088e6b522b4c9a",
-    "requiredStates": [
-      "plans_ready",
-      "checkout_unavailable_or_removed"
-    ],
-    "requiredActions": [
-      "inspect_plan_limits",
-      "select_plan_or_contact"
-    ],
-    "copyContractRef": "copy:020207bdf454830fc69e63cd038b0e5d577468967a9e42df0541e8b30097923f",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-09"
-  },
-  {
-    "path": "/nano-banana-3-vs-pro/",
-    "contentKey": "vs-pro",
-    "title": "Nano Banana 3 vs Nano Banana Pro (2.1): Tested Comparison",
-    "description": "Nano Banana 3 vs Nano Banana Pro compared on resolution, text rendering, reference images and price per image, with the same prompts run on both so you can pick.",
-    "index": false,
-    "canonical": "/nano-banana-3-vs-pro/",
-    "navLabel": "NB3 vs Pro",
-    "role": "compare",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/nano-banana-3-vs-pro/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "0f5f1ec3b7b6c97b9dac469561cd927874b729f400de99e19877baa8633d69a4",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:b94d5a8dd63d2c94b5ab6a0609df8a0b6cd51a08cccbe0505f79573a2009e8be",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-09"
-  },
-  {
-    "path": "/nano-banana-3-vs-midjourney/",
-    "contentKey": "vs-midjourney",
-    "title": "Nano Banana 3 vs Midjourney: Which Should You Use?",
-    "description": "Nano Banana 3 vs Midjourney compared: pricing, reference images, text in images and editing, with a clear verdict on which tool fits your work.",
-    "index": false,
-    "canonical": "/nano-banana-3-vs-midjourney/",
-    "navLabel": "NB3 vs Midjourney",
-    "role": "compare",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/nano-banana-3-vs-midjourney/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "d3ba928441eb4a5be9d32988dbdad65cb76bd4072d7bb35373f8d4218f2a8d60",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:8ba95559655b3bd112bdfe765345e3cd3ca36bb5180d3f3cbe25dd9b8c061d6a",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-09"
-  },
-  {
-    "path": "/what-is-nano-banana-3/",
-    "contentKey": "what-is",
-    "title": "What Is Nano Banana 3? The Image Model Explained",
-    "description": "Nano Banana 3 is Google DeepMind's newest image model, released December 2026. What it does, where to try it free, and how it differs from Nano Banana Pro.",
-    "index": false,
-    "canonical": "/what-is-nano-banana-3/",
-    "navLabel": "What is NB3",
-    "role": "guide",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/what-is-nano-banana-3/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "34b909efbbbb627c299a0d13e2a4a4fc74de9f7aee9ff7550fc7ec05ef11255b",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:dda3317d408194257a8501416aae2c7f19dc48146fb2c002478304315a47f776",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-09"
-  },
-  {
-    "path": "/prompts/",
-    "contentKey": "prompts",
-    "title": "Nano Banana 3 Prompts – Tested Templates to Copy",
-    "description": "Tested Nano Banana 3 prompt templates you can copy and adapt: poster text, product scenes, photo restaging and vertical covers, with notes on what each one needs.",
-    "index": false,
-    "canonical": "/prompts/",
-    "navLabel": "Prompts",
-    "role": "directory",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/prompts/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "ae82125cb0810a135910c9cb58256f3c1af268948101e0eebd40ead890ee4a4c",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:4356e021f214ed4f1fd1cf7da8d438397fd6e84dbbf7adb7aa11827c9b6a6766",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-09"
-  },
-  {
-    "path": "/nano-banana-3-alternatives/",
-    "contentKey": "alternatives",
-    "title": "Nano Banana 3 Alternatives – Free & Paid Tools Compared",
-    "description": "Compare free and paid Nano Banana 3 alternatives: what each tool costs, what you get without paying, and which one fits your job. Updated December 2026.",
-    "index": false,
-    "canonical": "/nano-banana-3-alternatives/",
-    "navLabel": "Alternatives",
-    "role": "compare",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/nano-banana-3-alternatives/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "5f5409e8a63d7baee9db5e93859c48ca86d778ac4878af99af05530123b7c0be",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:60eec36861ec2bbd3a2e12b068b868cb96dd22284877f23b7d1152b32b0b16cf",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-09"
-  },
-  {
-    "path": "/how-it-works/",
-    "contentKey": "how-it-works",
-    "title": "How to Use Nano Banana 3: Model, Input and Workflow",
-    "description": "See what happens when you generate an image with Nano Banana 3: your prompt and aspect ratio in, a finished watermarked picture out, explained step by step.",
-    "index": false,
-    "canonical": "/how-it-works/",
-    "navLabel": "How it works",
-    "role": "guide",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/how-it-works/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "85fdb0e8cdf3ac9d8ae4fe791c3b0a9e4aba7ce4fbd500af693d602c35b4b741",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:4c65b69d001ed6acab7a4126af80c634a744de5af82b1e02c69057006177fd21",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-09"
-  },
-  {
-    "path": "/privacy/",
-    "contentKey": "privacy",
-    "title": "Privacy Policy – Nano Banana 3",
-    "description": "What Nano Banana 3 collects, what is sent to Google when you generate an image, and how to ask for your data to be deleted.",
-    "index": false,
-    "canonical": "/privacy/",
-    "navLabel": "Privacy",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/privacy/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "b5b6c2cce58f087bf36180b2dd5c90b580990ecc5a40a91e4935dfaeef6461dd",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:a524dd5b6ee0b5d258a9ff59432ac8ff5ae48791049c224e5e7b046c11cd8258",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-09"
-  },
-  {
-    "path": "/terms/",
-    "contentKey": "terms",
-    "title": "Terms of Service – Nano Banana 3",
-    "description": "The rules for using Nano Banana 3: what the service does, what you may generate, and how credits and plans work.",
-    "index": false,
-    "canonical": "/terms/",
-    "navLabel": "Terms",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/terms/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "def2f262ec9e17cf74a2e0c7212c52fa38df0a2646e692deeeb5d9a98bc7c010",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:2b9d0f7b3ab501867b6be275256770a1de28bb89f7025b8aafb1f3eabae4ac8e",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-09"
-  },
-  {
-    "path": "/cookies/",
-    "contentKey": "cookies",
-    "title": "Cookie Notice – Nano Banana 3",
-    "description": "The cookies Nano Banana 3 uses, what each one does, and how to control them in your browser.",
-    "index": false,
-    "canonical": "/cookies/",
-    "navLabel": "Cookies",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/cookies/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "247d76d587ea79d34643e9efa68571f4156ce9267ef1b60095b6f111a4d3d546",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:4b2ffed0edefca64fc479a52b6044e50ebcfe7067d6ec2af108f70e734debd43",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-09"
-  },
-  {
-    "path": "/refund/",
-    "contentKey": "refund",
-    "title": "Refund Policy – Nano Banana 3",
-    "description": "How to cancel a Nano Banana 3 plan and when a refund applies: subscriptions, credit packs and how to request one.",
-    "index": false,
-    "canonical": "/refund/",
-    "navLabel": "Refunds",
-    "role": "legal",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/refund/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "72086f60ab25439ba9d7562e4988f52702fd2d87809aaae029f04f80cfe9f2e7",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:6926a641d237977f89a3edf5f12de61d41b80c31dde45cb5cd1676852a023ec9",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-09"
-  },
-  {
-    "path": "/contact/",
-    "contentKey": "contact",
-    "title": "Contact – Nano Banana 3",
-    "description": "Write to the Nano Banana 3 team about plans, credits, a wrong result or a privacy request. The contact form reaches the site's owner directly.",
-    "index": true,
-    "canonical": "/contact/",
-    "navLabel": "Contact",
-    "role": "contact",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "index",
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/contact/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "89dabc91cd686c9167e8a23f5b9adc889d92554fbb908c77507b6de9ea654d70",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:bdcf3fc6ec12ca8fc6951cc5fb32d1c630efaeef07fb2c724341e92e0da83cd5",
-    "verdict": "not_applicable",
-    "publicExposure": true,
-    "lastModified": "2026-12-09"
-  }
-],
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "Nano Banana 3 – Free No-Signup AI Image Generator",
+      "description": "Generate images with Nano Banana 3 free in your browser. No sign-up for your first image, pick an aspect ratio, and download the result.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Generator",
+      "role": "tool",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "46a6e44d4095ef554c65f7a795b7c2cfdf92cca7c6462a748673f3010c659576",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:aa5a063fb6e02c71bee42be4f102b9994e5cdb498f1f0aa8438ecbde1a1899de",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-09"
+    },
+    {
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "Nano Banana 3 Pricing – Free Daily Images, Pro & Packs",
+      "description": "Nano Banana 3 pricing: 1 free credit a day with no account, Pro from $4.90 for your first month, and one-time credit packs. Compare every plan before you pay.",
+      "index": true,
+      "canonical": "/pricing/",
+      "navLabel": "Pricing",
+      "role": "pricing",
+      "routeArchetype": "pricing",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pricing/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "7f96e530e29cc9f13074c855d8ee579fa909fa2986505c8469088e6b522b4c9a",
+      "requiredStates": [
+        "plans_ready",
+        "checkout_unavailable_or_removed"
+      ],
+      "requiredActions": [
+        "inspect_plan_limits",
+        "select_plan_or_contact"
+      ],
+      "copyContractRef": "copy:020207bdf454830fc69e63cd038b0e5d577468967a9e42df0541e8b30097923f",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-09"
+    },
+    {
+      "path": "/nano-banana-3-vs-pro/",
+      "contentKey": "vs-pro",
+      "title": "Nano Banana 3 vs Nano Banana Pro (2.1): Tested Comparison",
+      "description": "Nano Banana 3 vs Nano Banana Pro compared on resolution, text rendering, reference images and price per image, with the same prompts run on both so you can pick.",
+      "index": false,
+      "canonical": "/nano-banana-3-vs-pro/",
+      "navLabel": "NB3 vs Pro",
+      "role": "compare",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/nano-banana-3-vs-pro/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "0f5f1ec3b7b6c97b9dac469561cd927874b729f400de99e19877baa8633d69a4",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:b94d5a8dd63d2c94b5ab6a0609df8a0b6cd51a08cccbe0505f79573a2009e8be",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-09"
+    },
+    {
+      "path": "/nano-banana-3-vs-midjourney/",
+      "contentKey": "vs-midjourney",
+      "title": "Nano Banana 3 vs Midjourney: Which Should You Use?",
+      "description": "Nano Banana 3 vs Midjourney compared: pricing, reference images, text in images and editing, with a clear verdict on which tool fits your work.",
+      "index": false,
+      "canonical": "/nano-banana-3-vs-midjourney/",
+      "navLabel": "NB3 vs Midjourney",
+      "role": "compare",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/nano-banana-3-vs-midjourney/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "d3ba928441eb4a5be9d32988dbdad65cb76bd4072d7bb35373f8d4218f2a8d60",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:8ba95559655b3bd112bdfe765345e3cd3ca36bb5180d3f3cbe25dd9b8c061d6a",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-09"
+    },
+    {
+      "path": "/what-is-nano-banana-3/",
+      "contentKey": "what-is",
+      "title": "What Is Nano Banana 3? The Image Model Explained",
+      "description": "Nano Banana 3 is Google DeepMind's newest image model, released December 2026. What it does, where to try it free, and how it differs from Nano Banana Pro.",
+      "index": false,
+      "canonical": "/what-is-nano-banana-3/",
+      "navLabel": "What is NB3",
+      "role": "guide",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/what-is-nano-banana-3/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "34b909efbbbb627c299a0d13e2a4a4fc74de9f7aee9ff7550fc7ec05ef11255b",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:dda3317d408194257a8501416aae2c7f19dc48146fb2c002478304315a47f776",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-09"
+    },
+    {
+      "path": "/prompts/",
+      "contentKey": "prompts",
+      "title": "Nano Banana 3 Prompts – Tested Templates to Copy",
+      "description": "Tested Nano Banana 3 prompt templates you can copy and adapt: poster text, product scenes, photo restaging and vertical covers, with notes on what each one needs.",
+      "index": false,
+      "canonical": "/prompts/",
+      "navLabel": "Prompts",
+      "role": "directory",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/prompts/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "ae82125cb0810a135910c9cb58256f3c1af268948101e0eebd40ead890ee4a4c",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:4356e021f214ed4f1fd1cf7da8d438397fd6e84dbbf7adb7aa11827c9b6a6766",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-09"
+    },
+    {
+      "path": "/nano-banana-3-alternatives/",
+      "contentKey": "alternatives",
+      "title": "Nano Banana 3 Alternatives – Free & Paid Tools Compared",
+      "description": "Compare free and paid Nano Banana 3 alternatives: what each tool costs, what you get without paying, and which one fits your job. Updated December 2026.",
+      "index": false,
+      "canonical": "/nano-banana-3-alternatives/",
+      "navLabel": "Alternatives",
+      "role": "compare",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/nano-banana-3-alternatives/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "5f5409e8a63d7baee9db5e93859c48ca86d778ac4878af99af05530123b7c0be",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:60eec36861ec2bbd3a2e12b068b868cb96dd22284877f23b7d1152b32b0b16cf",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-09"
+    },
+    {
+      "path": "/how-it-works/",
+      "contentKey": "how-it-works",
+      "title": "How to Use Nano Banana 3: Model, Input and Workflow",
+      "description": "See what happens when you generate an image with Nano Banana 3: your prompt and aspect ratio in, a finished watermarked picture out, explained step by step.",
+      "index": false,
+      "canonical": "/how-it-works/",
+      "navLabel": "How it works",
+      "role": "guide",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/how-it-works/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "85fdb0e8cdf3ac9d8ae4fe791c3b0a9e4aba7ce4fbd500af693d602c35b4b741",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:4c65b69d001ed6acab7a4126af80c634a744de5af82b1e02c69057006177fd21",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-09"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Privacy Policy – Nano Banana 3",
+      "description": "What Nano Banana 3 collects, what is sent to Google when you generate an image, and how to ask for your data to be deleted.",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "b5b6c2cce58f087bf36180b2dd5c90b580990ecc5a40a91e4935dfaeef6461dd",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:a524dd5b6ee0b5d258a9ff59432ac8ff5ae48791049c224e5e7b046c11cd8258",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-09"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Terms of Service – Nano Banana 3",
+      "description": "The rules for using Nano Banana 3: what the service does, what you may generate, and how credits and plans work.",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "Terms",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "def2f262ec9e17cf74a2e0c7212c52fa38df0a2646e692deeeb5d9a98bc7c010",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:2b9d0f7b3ab501867b6be275256770a1de28bb89f7025b8aafb1f3eabae4ac8e",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-09"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Cookie Notice – Nano Banana 3",
+      "description": "The cookies Nano Banana 3 uses, what each one does, and how to control them in your browser.",
+      "index": false,
+      "canonical": "/cookies/",
+      "navLabel": "Cookies",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "247d76d587ea79d34643e9efa68571f4156ce9267ef1b60095b6f111a4d3d546",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:4b2ffed0edefca64fc479a52b6044e50ebcfe7067d6ec2af108f70e734debd43",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-09"
+    },
+    {
+      "path": "/refund/",
+      "contentKey": "refund",
+      "title": "Refund Policy – Nano Banana 3",
+      "description": "How to cancel a Nano Banana 3 plan and when a refund applies: subscriptions, credit packs and how to request one.",
+      "index": false,
+      "canonical": "/refund/",
+      "navLabel": "Refunds",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/refund/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "72086f60ab25439ba9d7562e4988f52702fd2d87809aaae029f04f80cfe9f2e7",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:6926a641d237977f89a3edf5f12de61d41b80c31dde45cb5cd1676852a023ec9",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-09"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact – Nano Banana 3",
+      "description": "Write to the Nano Banana 3 team about plans, credits, a wrong result or a privacy request. The contact form reaches the site's owner directly.",
+      "index": true,
+      "canonical": "/contact/",
+      "navLabel": "Contact",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "89dabc91cd686c9167e8a23f5b9adc889d92554fbb908c77507b6de9ea654d70",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:bdcf3fc6ec12ca8fc6951cc5fb32d1c630efaeef07fb2c724341e92e0da83cd5",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-09"
+    }
+  ],
   "nav": [
-  {
-    "label": "Generator",
-    "href": "/"
-  },
-  {
-    "label": "Pricing",
-    "href": "/pricing/"
-  },
-  {
-    "label": "Prompts",
-    "href": "/prompts/"
-  }
-],
+    {
+      "label": "Generator",
+      "href": "/"
+    },
+    {
+      "label": "Pricing",
+      "href": "/pricing/"
+    },
+    {
+      "label": "Prompts",
+      "href": "/prompts/"
+    }
+  ],
   "navGroups": [],
   "navMore": [],
   "design": {
-  "background": "#f3f1ea",
-  "surface": "#ffffff",
-  "text": "#1b1814",
-  "accent": "#f2b705",
-  "font": "system-ui, sans-serif"
-},
-  "visual": {
-  "layoutArchetype": "A studio wall: one paper ground, one content edge, sections",
-  "navigationModel": "Logo left, four links grouped close (Generator, Prompts, Pri",
-  "heroComposition": "One condensed poster line plus one sentence on the paper gro",
-  "radiusFamily": "14px on cards and the bench, 8px on controls; an inner corne",
-  "buttonGeometry": "48px-tall flat rectangles, 8px corners; the primary is solid",
-  "surfaceTreatment": "Panels are flat white #FFFFFF cards on the paper ground, one",
-  "backgroundTexture": "None — the paper ground is flat; the print world lives in th",
-  "dataDisplay": "Facts as label-left value-right plates; comparisons as real",
-  "iconLanguage": "Almost none: simple line marks only inside controls (upload,",
-  "sectionSequence": [
-    "tool-bench",
-    "facts",
-    "examples-contact-sheet",
-    "how-it-works",
-    "closing-back-to-the-tool"
-  ],
-  "density": "comfortable",
-  "motion": "subtle",
-  "motionMotifs": [
-    "the finished print rises into its frame (opacity plus 12px t",
-    "progress stages tick from reading to composing to rendering",
-    "controls answer a press by deepening fill, 150ms"
-  ],
-  "typeScale": 1.33,
-  "headingWeight": 400,
-  "headingCase": "none",
-  "contentMeasure": 78,
-  "maxWidth": 1200,
-  "colors": {
     "background": "#f3f1ea",
     "surface": "#ffffff",
     "text": "#1b1814",
     "accent": "#f2b705",
-    "secondary": "#6b5b12",
-    "gradient": {
-      "angle": 195,
-      "from": "#f3eacf",
-      "to": "#f3e0a5"
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "A studio wall: one paper ground, one content edge, sections",
+    "navigationModel": "Logo left, four links grouped close (Generator, Prompts, Pri",
+    "heroComposition": "One condensed poster line plus one sentence on the paper gro",
+    "radiusFamily": "14px on cards and the bench, 8px on controls; an inner corne",
+    "buttonGeometry": "48px-tall flat rectangles, 8px corners; the primary is solid",
+    "surfaceTreatment": "Panels are flat white #FFFFFF cards on the paper ground, one",
+    "backgroundTexture": "None — the paper ground is flat; the print world lives in th",
+    "dataDisplay": "Facts as label-left value-right plates; comparisons as real",
+    "iconLanguage": "Almost none: simple line marks only inside controls (upload,",
+    "sectionSequence": [
+      "tool-bench",
+      "facts",
+      "examples-contact-sheet",
+      "how-it-works",
+      "closing-back-to-the-tool"
+    ],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      "the finished print rises into its frame (opacity plus 12px t",
+      "progress stages tick from reading to composing to rendering",
+      "controls answer a press by deepening fill, 150ms"
+    ],
+    "typeScale": 1.33,
+    "headingWeight": 400,
+    "headingCase": "none",
+    "contentMeasure": 78,
+    "maxWidth": 1200,
+    "colors": {
+      "background": "#f3f1ea",
+      "surface": "#ffffff",
+      "text": "#1b1814",
+      "accent": "#f2b705",
+      "secondary": "#6b5b12",
+      "gradient": {
+        "angle": 195,
+        "from": "#f3eacf",
+        "to": "#f3e0a5"
+      },
+      "font": "'Source Sans 3', system-ui, sans-serif",
+      "headingFont": "'Anton', 'Arial Narrow', sans-serif"
     },
-    "font": "'Source Sans 3', system-ui, sans-serif",
-    "headingFont": "'Anton', 'Arial Narrow', sans-serif"
-  },
-  "variantDefaults": {
-    "hero": "one condensed Anton line and one sentence, never two paragra",
-    "tool": "one bounded bench card holding the whole loop; prompt column",
-    "button": "48px flat, 8px corners, one ink fill #1B1814; hover deepens",
-    "input": "white fill, 1.5px #8A8272 edge (≥3:1 on white), 8px corners,",
-    "gallery": "contact-sheet frames: equal white frames, tape corners, one-",
-    "header": "at 430px and below the nav collapses to brand plus one menu"
-  },
-  "aestheticDirection": "print rail studio",
-  "customDialect": {
-    "space": {
-      "related": 1,
-      "group": 1.15,
-      "section": 1.25
+    "variantDefaults": {
+      "hero": "one condensed Anton line and one sentence, never two paragra",
+      "tool": "one bounded bench card holding the whole loop; prompt column",
+      "button": "48px flat, 8px corners, one ink fill #1B1814; hover deepens",
+      "input": "white fill, 1.5px #8A8272 edge (≥3:1 on white), 8px corners,",
+      "gallery": "contact-sheet frames: equal white frames, tape corners, one-",
+      "header": "at 430px and below the nav collapses to brand plus one menu"
     },
-    "headingTracking": "-0.01em",
-    "displayFloorBoost": 1.1,
-    "textureOpacity": 0,
-    "motion": {
-      "duration": 0.8,
-      "distance": 1,
-      "ease": "cubic-bezier(0.3,0,0.2,1)"
-    }
-  },
-  "firstScreenBrief": "",
-  "brandVoice": {
-    "headline": "One free image, every day.",
-    "lede": "Describe your image, pick a ratio, and Nano Banana 3 renders it here — no sign-up for your first one."
-  },
-  "signatureObject": "",
-  "subjectInventory": []
-},
-  "composition": {
-  "root": {
-    "type": "shell",
-    "children": [
-      {
-        "type": "nav"
+    "aestheticDirection": "print rail studio",
+    "customDialect": {
+      "space": {
+        "related": 1,
+        "group": 1.15,
+        "section": 1.25
       },
-      {
-        "type": "hero",
-        "variant": "one-line poster headline and one sentence, left-aligned on t",
-        "emphasis": "lead"
-      },
-      {
-        "type": "tool",
-        "variant": "one wide print-bench card: prompt field and ratio picker on",
-        "label": "Generator",
-        "capability": "nb3-generate",
-        "motion": "the finished print rises into its frame with a short opacity"
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "prose",
-            "source": "facts",
-            "emphasis": "normal",
-            "span": 6
-          },
-          {
-            "type": "dataGrid",
-            "variant": "model fact plate: each fact one row, label left, value right",
-            "source": "facts",
-            "span": 6,
-            "mobilePresentation": "cards"
-          }
-        ]
-      },
-      {
-        "type": "gallery",
-        "variant": "contact-sheet strip: equal frames with tape corners and a on",
-        "source": "examples",
-        "motion": "frames lift 2px on hover, none at rest"
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "steps",
-            "variant": "plain numbered pipeline, numbers at text size",
-            "source": "how-it-works",
-            "span": 7
-          },
-          {
-            "type": "prose",
-            "source": "how-it-works",
-            "emphasis": "quiet",
-            "span": 5
-          }
-        ]
-      },
-      {
-        "type": "actions",
-        "variant": "closing band: one link whose words are the tool's own verb,",
-        "source": "start"
-      },
-      {
-        "type": "footer"
+      "headingTracking": "-0.01em",
+      "displayFloorBoost": 1.1,
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 0.8,
+        "distance": 1,
+        "ease": "cubic-bezier(0.3,0,0.2,1)"
       }
-    ]
-  }
-},
-  "routeCompositions": {
-  "/pricing/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "short headline with the monthly/annual toggle beside it, eve",
-          "emphasis": "lead"
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "cards",
-              "variant": "three columns on one screen: Free (outline, quieter), then t",
-              "source": "plans",
-              "span": 12
-            },
-            {
-              "type": "table",
-              "variant": "grouped comparison rows, recommended column tinted",
-              "source": "comparison",
-              "span": 12,
-              "mobilePresentation": "cards"
-            },
-            {
-              "type": "faq",
-              "variant": "collapsed questions, one line each until opened",
-              "source": "faq",
-              "span": 9
-            }
-          ]
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "One free image, every day.",
+      "lede": "Describe your image, pick a ratio, and Nano Banana 3 renders it here — no sign-up for your first one."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
   },
-  "/nano-banana-3-vs-pro/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "verdict headline: one line naming the pick",
-          "emphasis": "lead"
-        },
-        {
-          "type": "prose",
-          "source": "verdict",
-          "emphasis": "lead",
-          "span": 12
-        },
-        {
-          "type": "table",
-          "variant": "two-column comparison, honest where Pro wins",
-          "source": "side-by-side",
-          "span": 12,
-          "mobilePresentation": "cards"
-        },
-        {
-          "type": "gallery",
-          "variant": "paired test prints, one per row, captioned with the prompt u",
-          "source": "test-images",
-          "span": 12
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/nano-banana-3-vs-midjourney/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "verdict headline: one line naming the pick",
-          "emphasis": "lead"
-        },
-        {
-          "type": "prose",
-          "source": "verdict",
-          "emphasis": "lead",
-          "span": 12
-        },
-        {
-          "type": "table",
-          "variant": "two-column comparison, honest where Midjourney wins",
-          "source": "side-by-side",
-          "span": 12,
-          "mobilePresentation": "cards"
-        },
-        {
-          "type": "gallery",
-          "variant": "paired test prints, one per row, captioned with the prompt u",
-          "source": "test-images",
-          "span": 12
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/nano-banana-3-alternatives/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "emphasis": "lead"
-        },
-        {
-          "type": "prose",
-          "source": "answer",
-          "span": 8
-        },
-        {
-          "type": "cards",
-          "variant": "one card per alternative: what it costs, what is free, where",
-          "source": "alternatives",
-          "span": 12
-        },
-        {
-          "type": "table",
-          "variant": "job-to-tool rows",
-          "source": "when-to-use-which",
-          "span": 12,
-          "mobilePresentation": "cards"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/what-is-nano-banana-3/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "emphasis": "lead"
-        },
-        {
-          "type": "prose",
-          "source": "answer",
-          "span": 8
-        },
-        {
-          "type": "cards",
-          "variant": "each capability one card with the fact it names, no icon til",
-          "source": "capabilities",
-          "span": 12
-        },
-        {
-          "type": "timeline",
-          "variant": "release and update line with dates",
-          "source": "status",
-          "span": 8
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/how-it-works/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "emphasis": "lead"
-        },
-        {
-          "type": "prose",
-          "source": "answer",
-          "span": 8
-        },
-        {
-          "type": "steps",
-          "variant": "numbered pipeline, plain numbers",
-          "source": "pipeline",
-          "span": 8
-        },
-        {
-          "type": "prose",
-          "source": "watermark-and-privacy",
-          "span": 8
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/prompts/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "one line and one sentence",
-          "emphasis": "lead"
-        },
-        {
-          "type": "gallery",
-          "variant": "contact-sheet frames: each tested prompt as one frame with t",
-          "source": "gallery",
-          "span": 12
-        },
-        {
-          "type": "prose",
-          "source": "how-to-adapt",
-          "span": 8
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/contact/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "emphasis": "lead"
-        },
-        {
-          "type": "prose",
-          "source": "what-we-cannot-help",
-          "emphasis": "quiet",
-          "span": 5
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/privacy/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "prose",
-          "source": "what-we-collect",
-          "span": 8
-        },
-        {
-          "type": "prose",
-          "source": "requests-and-choices",
-          "span": 8
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/terms/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "prose",
-          "source": "service-and-use",
-          "span": 8
-        },
-        {
-          "type": "prose",
-          "source": "credits-and-plans",
-          "span": 8
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/cookies/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "prose",
-          "source": "cookies-we-use",
-          "span": 8
-        },
-        {
-          "type": "prose",
-          "source": "controlling-cookies",
-          "span": 8
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/refund/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "prose",
-          "source": "subscriptions",
-          "span": 8
-        },
-        {
-          "type": "prose",
-          "source": "packs-and-requests",
-          "span": 8
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/": {
+  "composition": {
     "root": {
       "type": "shell",
       "children": [
@@ -984,918 +550,1372 @@
         }
       ]
     }
-  }
-},
+  },
+  "routeCompositions": {
+    "/pricing/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "short headline with the monthly/annual toggle beside it, eve",
+            "emphasis": "lead"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "cards",
+                "variant": "three columns on one screen: Free (outline, quieter), then t",
+                "source": "plans",
+                "span": 12
+              },
+              {
+                "type": "table",
+                "variant": "grouped comparison rows, recommended column tinted",
+                "source": "comparison",
+                "span": 12,
+                "mobilePresentation": "cards"
+              },
+              {
+                "type": "faq",
+                "variant": "collapsed questions, one line each until opened",
+                "source": "faq",
+                "span": 9
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/nano-banana-3-vs-pro/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "verdict headline: one line naming the pick",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "verdict",
+            "emphasis": "lead",
+            "span": 12
+          },
+          {
+            "type": "table",
+            "variant": "two-column comparison, honest where Pro wins",
+            "source": "side-by-side",
+            "span": 12,
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "gallery",
+            "variant": "paired test prints, one per row, captioned with the prompt u",
+            "source": "test-images",
+            "span": 12
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/nano-banana-3-vs-midjourney/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "verdict headline: one line naming the pick",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "verdict",
+            "emphasis": "lead",
+            "span": 12
+          },
+          {
+            "type": "table",
+            "variant": "two-column comparison, honest where Midjourney wins",
+            "source": "side-by-side",
+            "span": 12,
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "gallery",
+            "variant": "paired test prints, one per row, captioned with the prompt u",
+            "source": "test-images",
+            "span": 12
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/nano-banana-3-alternatives/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "answer",
+            "span": 8
+          },
+          {
+            "type": "cards",
+            "variant": "one card per alternative: what it costs, what is free, where",
+            "source": "alternatives",
+            "span": 12
+          },
+          {
+            "type": "table",
+            "variant": "job-to-tool rows",
+            "source": "when-to-use-which",
+            "span": 12,
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/what-is-nano-banana-3/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "answer",
+            "span": 8
+          },
+          {
+            "type": "cards",
+            "variant": "each capability one card with the fact it names, no icon til",
+            "source": "capabilities",
+            "span": 12
+          },
+          {
+            "type": "timeline",
+            "variant": "release and update line with dates",
+            "source": "status",
+            "span": 8
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/how-it-works/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "answer",
+            "span": 8
+          },
+          {
+            "type": "steps",
+            "variant": "numbered pipeline, plain numbers",
+            "source": "pipeline",
+            "span": 8
+          },
+          {
+            "type": "prose",
+            "source": "watermark-and-privacy",
+            "span": 8
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/prompts/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "one line and one sentence",
+            "emphasis": "lead"
+          },
+          {
+            "type": "gallery",
+            "variant": "contact-sheet frames: each tested prompt as one frame with t",
+            "source": "gallery",
+            "span": 12
+          },
+          {
+            "type": "prose",
+            "source": "how-to-adapt",
+            "span": 8
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "what-we-cannot-help",
+            "emphasis": "quiet",
+            "span": 5
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "source": "what-we-collect",
+            "span": 8
+          },
+          {
+            "type": "prose",
+            "source": "requests-and-choices",
+            "span": 8
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "source": "service-and-use",
+            "span": 8
+          },
+          {
+            "type": "prose",
+            "source": "credits-and-plans",
+            "span": 8
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "source": "cookies-we-use",
+            "span": 8
+          },
+          {
+            "type": "prose",
+            "source": "controlling-cookies",
+            "span": 8
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/refund/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "source": "subscriptions",
+            "span": 8
+          },
+          {
+            "type": "prose",
+            "source": "packs-and-requests",
+            "span": 8
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "one-line poster headline and one sentence, left-aligned on t",
+            "emphasis": "lead"
+          },
+          {
+            "type": "tool",
+            "variant": "one wide print-bench card: prompt field and ratio picker on",
+            "label": "Generator",
+            "capability": "nb3-generate",
+            "motion": "the finished print rises into its frame with a short opacity"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "prose",
+                "source": "facts",
+                "emphasis": "normal",
+                "span": 6
+              },
+              {
+                "type": "dataGrid",
+                "variant": "model fact plate: each fact one row, label left, value right",
+                "source": "facts",
+                "span": 6,
+                "mobilePresentation": "cards"
+              }
+            ]
+          },
+          {
+            "type": "gallery",
+            "variant": "contact-sheet strip: equal frames with tape corners and a on",
+            "source": "examples",
+            "motion": "frames lift 2px on hover, none at rest"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "steps",
+                "variant": "plain numbered pipeline, numbers at text size",
+                "source": "how-it-works",
+                "span": 7
+              },
+              {
+                "type": "prose",
+                "source": "how-it-works",
+                "emphasis": "quiet",
+                "span": 5
+              }
+            ]
+          },
+          {
+            "type": "actions",
+            "variant": "closing band: one link whose words are the tool's own verb,",
+            "source": "start"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
   "capabilities": [],
   "toolSpecs": [
-  {
-    "id": "nb3-generate",
-    "title": "Nano Banana 3 Generator",
-    "jtbd": "Generate an image from the visitor's text prompt with the Nano Banana 3 model: prompt and aspect ratio in, one rendered NB3 image out for preview and download at the plan's resolution.",
-    "inputs": [
-      {
-        "id": "prompt",
-        "kind": "text",
-        "label": "Prompt",
-        "placeholder": "Describe the image you want — subject, setting, light, any text in quotes",
-        "required": true,
-        "multiline": true,
-        "typical": {
+    {
+      "id": "nb3-generate",
+      "title": "Nano Banana 3 Generator",
+      "jtbd": "Generate an image from the visitor's text prompt with the Nano Banana 3 model: prompt and aspect ratio in, one rendered NB3 image out for preview and download at the plan's resolution.",
+      "inputs": [
+        {
+          "id": "prompt",
           "kind": "text",
-          "profile": "one to three sentences, 20-60 words, describing one scene or edit"
-        }
-      },
-      {
-        "id": "aspect-ratio",
-        "kind": "select",
-        "label": "Aspect ratio",
-        "required": true,
-        "options": [
-          {
-            "value": "1:1",
-            "label": "1:1"
-          },
-          {
-            "value": "4:3",
-            "label": "4:3"
-          },
-          {
-            "value": "3:4",
-            "label": "3:4"
-          },
-          {
-            "value": "16:9",
-            "label": "16:9"
+          "label": "Prompt",
+          "placeholder": "Describe the image you want — subject, setting, light, any text in quotes",
+          "required": true,
+          "multiline": true,
+          "typical": {
+            "kind": "text",
+            "profile": "one to three sentences, 20-60 words, describing one scene or edit"
           }
-        ]
-      }
-    ],
-    "output": {
-      "label": "NB3 image",
-      "description": "One rendered NB3 image shown in the print frame with its ratio captioned on the tape strip, a Download button under it; a failed run states the cause and refunds the credit."
-    },
-    "acceptance": [
-      {
-        "id": "prompt-generates-image",
-        "given": {
-          "prompt": "Matte speckled stoneware coffee cup on warm travertine stone beside morning window shadows, natural studio lighting",
-          "aspect-ratio": "1:1"
         },
-        "expect": [],
-        "actions": [
-          {
-            "do": "click",
-            "target": "@primary"
+        {
+          "id": "aspect-ratio",
+          "kind": "select",
+          "label": "Aspect ratio",
+          "required": true,
+          "options": [
+            {
+              "value": "1:1",
+              "label": "1:1"
+            },
+            {
+              "value": "4:3",
+              "label": "4:3"
+            },
+            {
+              "value": "3:4",
+              "label": "3:4"
+            },
+            {
+              "value": "16:9",
+              "label": "16:9"
+            }
+          ]
+        }
+      ],
+      "output": {
+        "label": "NB3 image",
+        "description": "One rendered NB3 image shown in the print frame with its ratio captioned on the tape strip, a Download button under it; a failed run states the cause and refunds the credit."
+      },
+      "acceptance": [
+        {
+          "id": "prompt-generates-image",
+          "given": {
+            "prompt": "Matte speckled stoneware coffee cup on warm travertine stone beside morning window shadows, natural studio lighting",
+            "aspect-ratio": "1:1"
           },
-          {
-            "do": "wait",
-            "ms": 10000
-          },
-          {
-            "do": "wait-for",
-            "target": "[data-tool-output]",
-            "attr": "data-state",
-            "value": "done",
-            "timeoutMs": 8000
-          },
-          {
-            "do": "assert-count",
-            "target": "[data-tool-output] img",
-            "min": 1
-          },
-          {
-            "do": "assert-text",
-            "target": "[data-tool-output]",
-            "contains": "1:1"
-          },
-          {
-            "do": "download",
-            "target": "Download",
-            "minBytes": 20000,
-            "type": "png"
-          }
-        ]
-      }
+          "expect": [],
+          "actions": [
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "wait",
+              "ms": 10000
+            },
+            {
+              "do": "wait-for",
+              "target": "[data-tool-output]",
+              "attr": "data-state",
+              "value": "done",
+              "timeoutMs": 8000
+            },
+            {
+              "do": "assert-count",
+              "target": "[data-tool-output] img",
+              "min": 1
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-tool-output]",
+              "contains": "1:1"
+            },
+            {
+              "do": "download",
+              "target": "Download",
+              "minBytes": 20000,
+              "type": "png"
+            }
+          ]
+        }
+      ],
+      "execution": "server",
+      "privacy": "upload-ephemeral",
+      "privacyNote": "The prompt and ratio are sent to the site's server, which calls the Nano Banana 3 model (Google Gemini API) with the owner's key; the prompt is not stored after the run and no account is needed for th"
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [],
+    "toolPromises": [
+      "Generate an image from the visitor's text prompt with the Nano Banana 3 model: prompt and aspect ratio in, one rendered NB3 image out for preview and download at the plan's resolution."
     ],
-    "execution": "server",
-    "privacy": "upload-ephemeral",
-    "privacyNote": "The prompt and ratio are sent to the site's server, which calls the Nano Banana 3 model (Google Gemini API) with the owner's key; the prompt is not stored after the run and no account is needed for th"
-  }
-],
-  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Generate an image from the visitor's text prompt with the Nano Banana 3 model: prompt and aspect ratio in, one rendered NB3 image out for preview and download at the plan's resolution."],"requiresAuth":true,"requiresBilling":false},
+    "requiresAuth": true,
+    "requiresBilling": false
+  },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in"]},
-  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
   "demandSelectionHash": "0cb141dcaf812f164ecd35d8286c6e0da3534c141b57de2ec4adf97db6628e19",
   "assetPlan": [
-  {
-    "path": "/images/nb3-first-print.png",
-    "subject": "A finished photographic print closed with two strips of banana-yellow masking tape, pinned to a pale studio pinboard, a small caption plate under it",
-    "purpose": "",
-    "alt": "A finished photograph taped with two yellow masking-tape strips to a pale studio pinboard, a caption plate beneath it",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "hero-subject",
-    "route": "/",
-    "sectionId": null,
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "Set at the right of the facts section as a framed print with real tape corners, never as a background; sized so the tool bench keeps the first screen",
-    "shape": "portrait print with a white paper border",
-    "caption": "A finished print, taped up and captioned the way photographers deliver work."
-  },
-  {
-    "path": "/images/nb3-contact-sheet.png",
-    "subject": "A photographer's contact sheet of small varied test prints lying on a light table beside a loupe",
-    "purpose": "",
-    "alt": "A contact sheet of small varied test photographs on a light table with a loupe beside it",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/",
-    "sectionId": "examples",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "A wide captioned figure opening the examples section, cut flat with no frame so it reads as the sheet itself",
-    "caption": "Test prints laid out like a contact sheet before the ones worth keeping are chosen."
-  },
-  {
-    "path": "/images/nb3-creator-desk.png",
-    "subject": "A designer at a daylight desk comparing two taped test prints against a notebook of written prompts",
-    "purpose": "",
-    "alt": "A designer at a daylight desk comparing two taped prints with an open notebook of written notes",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/prompts/",
-    "sectionId": "gallery",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "A captioned figure beside the how-to-adapt prose, framed like a work-in-progress photo rather than a marketing shot"
-  },
-  {
-    "path": "/images/entities/nb3-release-date.svg",
-    "subject": "Release date",
-    "purpose": "",
-    "alt": "Release date",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "nb3-release-date",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/nb3-layered-editing.svg",
-    "subject": "Layered editing",
-    "purpose": "",
-    "alt": "Layered editing",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "nb3-layered-editing",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/nb3-spatial.svg",
-    "subject": "Spatial understanding",
-    "purpose": "",
-    "alt": "Spatial understanding",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "nb3-spatial",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/nb3-aspect-ratios.svg",
-    "subject": "Aspect ratios",
-    "purpose": "",
-    "alt": "Aspect ratios",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "nb3-aspect-ratios",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/nb3-synthid.svg",
-    "subject": "Provenance",
-    "purpose": "",
-    "alt": "Provenance",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "nb3-synthid",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/billing.svg",
-    "subject": "Billing",
-    "purpose": "",
-    "alt": "Billing",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Billing",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/credits.svg",
-    "subject": "Credits",
-    "purpose": "",
-    "alt": "Credits",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Credits",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/account-needed.svg",
-    "subject": "Account needed",
-    "purpose": "",
-    "alt": "Account needed",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Account needed",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/best-for.svg",
-    "subject": "Best for",
-    "purpose": "",
-    "alt": "Best for",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Best for",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/model.svg",
-    "subject": "Model",
-    "purpose": "",
-    "alt": "Model",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Model",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/how-you-pay.svg",
-    "subject": "How you pay",
-    "purpose": "",
-    "alt": "How you pay",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "How you pay",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/top-resolution.svg",
-    "subject": "Top resolution",
-    "purpose": "",
-    "alt": "Top resolution",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Top resolution",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/text-in-images.svg",
-    "subject": "Text in images",
-    "purpose": "",
-    "alt": "Text in images",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Text in images",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/reference-images.svg",
-    "subject": "Reference images",
-    "purpose": "",
-    "alt": "Reference images",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Reference images",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/account.svg",
-    "subject": "Account",
-    "purpose": "",
-    "alt": "Account",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "Account",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/free-try.svg",
-    "subject": "Free way to try",
-    "purpose": "",
-    "alt": "Free way to try",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "free-try",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/entry-price.svg",
-    "subject": "Cheapest paid entry",
-    "purpose": "",
-    "alt": "Cheapest paid entry",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "entry-price",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/reference-image.svg",
-    "subject": "Reference image support",
-    "purpose": "",
-    "alt": "Reference image support",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "reference-image",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/text-render.svg",
-    "subject": "Text in images",
-    "purpose": "",
-    "alt": "Text in images",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "text-render",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/style.svg",
-    "subject": "Style and mood",
-    "purpose": "",
-    "alt": "Style and mood",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "style",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/workflow.svg",
-    "subject": "How you use it",
-    "purpose": "",
-    "alt": "How you use it",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "workflow",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/commercial.svg",
-    "subject": "Commercial use of outputs",
-    "purpose": "",
-    "alt": "Commercial use of outputs",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "commercial",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/nb3-this-site.svg",
-    "subject": "This site",
-    "purpose": "",
-    "alt": "This site",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "nb3-this-site",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/nb3-deepmind-announcement.svg",
-    "subject": "Google DeepMind",
-    "purpose": "",
-    "alt": "Google DeepMind",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "nb3-deepmind-announcement",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/nb3-family-listing.svg",
-    "subject": "Nano Banana family",
-    "purpose": "",
-    "alt": "Nano Banana family",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "nb3-family-listing",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/nb3-api-access.svg",
-    "subject": "Third-party API access",
-    "purpose": "",
-    "alt": "Third-party API access",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "nb3-api-access",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/prompt-poster.svg",
-    "subject": "Poster with real text",
-    "purpose": "",
-    "alt": "Poster with real text",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "prompt-poster",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/prompt-product.svg",
-    "subject": "Product in a lifestyle scene",
-    "purpose": "",
-    "alt": "Product in a lifestyle scene",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "prompt-product",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/prompt-restage.svg",
-    "subject": "Restage an existing photo",
-    "purpose": "",
-    "alt": "Restage an existing photo",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "prompt-restage",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/prompt-trio.svg",
-    "subject": "Steady character trio",
-    "purpose": "",
-    "alt": "Steady character trio",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "prompt-trio",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/prompt-evening.svg",
-    "subject": "Evening event poster",
-    "purpose": "",
-    "alt": "Evening event poster",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "prompt-evening",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/prompt-vertical.svg",
-    "subject": "Vertical feed cover",
-    "purpose": "",
-    "alt": "Vertical feed cover",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "prompt-vertical",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/nb3-own.svg",
-    "subject": "Nano Banana 3 (this site)",
-    "purpose": "",
-    "alt": "Nano Banana 3 (this site)",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "nb3-own",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/bing-image-creator.svg",
-    "subject": "Bing Image Creator",
-    "purpose": "",
-    "alt": "Bing Image Creator",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "bing-image-creator",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/midjourney.svg",
-    "subject": "Midjourney",
-    "purpose": "",
-    "alt": "Midjourney",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "midjourney",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/nanobanana3online.svg",
-    "subject": "Nano Banana 3 Online",
-    "purpose": "",
-    "alt": "Nano Banana 3 Online",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "nanobanana3online",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/trynanobanana.svg",
-    "subject": "Try Nano Banana",
-    "purpose": "",
-    "alt": "Try Nano Banana",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "trynanobanana",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  }
-],
+    {
+      "path": "/images/nb3-first-print.png",
+      "subject": "A finished photographic print closed with two strips of banana-yellow masking tape, pinned to a pale studio pinboard, a small caption plate under it",
+      "purpose": "",
+      "alt": "A finished photograph taped with two yellow masking-tape strips to a pale studio pinboard, a caption plate beneath it",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "hero-subject",
+      "route": "/",
+      "sectionId": null,
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "Set at the right of the facts section as a framed print with real tape corners, never as a background; sized so the tool bench keeps the first screen",
+      "shape": "portrait print with a white paper border",
+      "caption": "A finished print, taped up and captioned the way photographers deliver work."
+    },
+    {
+      "path": "/images/nb3-contact-sheet.png",
+      "subject": "A photographer's contact sheet of small varied test prints lying on a light table beside a loupe",
+      "purpose": "",
+      "alt": "A contact sheet of small varied test photographs on a light table with a loupe beside it",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "examples",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "A wide captioned figure opening the examples section, cut flat with no frame so it reads as the sheet itself",
+      "caption": "Test prints laid out like a contact sheet before the ones worth keeping are chosen."
+    },
+    {
+      "path": "/images/nb3-creator-desk.png",
+      "subject": "A designer at a daylight desk comparing two taped test prints against a notebook of written prompts",
+      "purpose": "",
+      "alt": "A designer at a daylight desk comparing two taped prints with an open notebook of written notes",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/prompts/",
+      "sectionId": "gallery",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "A captioned figure beside the how-to-adapt prose, framed like a work-in-progress photo rather than a marketing shot"
+    },
+    {
+      "path": "/images/entities/nb3-release-date.svg",
+      "subject": "Release date",
+      "purpose": "",
+      "alt": "Release date",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "nb3-release-date",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/nb3-layered-editing.svg",
+      "subject": "Layered editing",
+      "purpose": "",
+      "alt": "Layered editing",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "nb3-layered-editing",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/nb3-spatial.svg",
+      "subject": "Spatial understanding",
+      "purpose": "",
+      "alt": "Spatial understanding",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "nb3-spatial",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/nb3-aspect-ratios.svg",
+      "subject": "Aspect ratios",
+      "purpose": "",
+      "alt": "Aspect ratios",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "nb3-aspect-ratios",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/nb3-synthid.svg",
+      "subject": "Provenance",
+      "purpose": "",
+      "alt": "Provenance",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "nb3-synthid",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/billing.svg",
+      "subject": "Billing",
+      "purpose": "",
+      "alt": "Billing",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Billing",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/credits.svg",
+      "subject": "Credits",
+      "purpose": "",
+      "alt": "Credits",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Credits",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/account-needed.svg",
+      "subject": "Account needed",
+      "purpose": "",
+      "alt": "Account needed",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Account needed",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/best-for.svg",
+      "subject": "Best for",
+      "purpose": "",
+      "alt": "Best for",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Best for",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/model.svg",
+      "subject": "Model",
+      "purpose": "",
+      "alt": "Model",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Model",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/how-you-pay.svg",
+      "subject": "How you pay",
+      "purpose": "",
+      "alt": "How you pay",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "How you pay",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/top-resolution.svg",
+      "subject": "Top resolution",
+      "purpose": "",
+      "alt": "Top resolution",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Top resolution",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/text-in-images.svg",
+      "subject": "Text in images",
+      "purpose": "",
+      "alt": "Text in images",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Text in images",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/reference-images.svg",
+      "subject": "Reference images",
+      "purpose": "",
+      "alt": "Reference images",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Reference images",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/account.svg",
+      "subject": "Account",
+      "purpose": "",
+      "alt": "Account",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Account",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/free-try.svg",
+      "subject": "Free way to try",
+      "purpose": "",
+      "alt": "Free way to try",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "free-try",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/entry-price.svg",
+      "subject": "Cheapest paid entry",
+      "purpose": "",
+      "alt": "Cheapest paid entry",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "entry-price",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/reference-image.svg",
+      "subject": "Reference image support",
+      "purpose": "",
+      "alt": "Reference image support",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "reference-image",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/text-render.svg",
+      "subject": "Text in images",
+      "purpose": "",
+      "alt": "Text in images",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "text-render",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/style.svg",
+      "subject": "Style and mood",
+      "purpose": "",
+      "alt": "Style and mood",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "style",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/workflow.svg",
+      "subject": "How you use it",
+      "purpose": "",
+      "alt": "How you use it",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "workflow",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/commercial.svg",
+      "subject": "Commercial use of outputs",
+      "purpose": "",
+      "alt": "Commercial use of outputs",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "commercial",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/nb3-this-site.svg",
+      "subject": "This site",
+      "purpose": "",
+      "alt": "This site",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "nb3-this-site",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/nb3-deepmind-announcement.svg",
+      "subject": "Google DeepMind",
+      "purpose": "",
+      "alt": "Google DeepMind",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "nb3-deepmind-announcement",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/nb3-family-listing.svg",
+      "subject": "Nano Banana family",
+      "purpose": "",
+      "alt": "Nano Banana family",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "nb3-family-listing",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/nb3-api-access.svg",
+      "subject": "Third-party API access",
+      "purpose": "",
+      "alt": "Third-party API access",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "nb3-api-access",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/prompt-poster.svg",
+      "subject": "Poster with real text",
+      "purpose": "",
+      "alt": "Poster with real text",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "prompt-poster",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/prompt-product.svg",
+      "subject": "Product in a lifestyle scene",
+      "purpose": "",
+      "alt": "Product in a lifestyle scene",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "prompt-product",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/prompt-restage.svg",
+      "subject": "Restage an existing photo",
+      "purpose": "",
+      "alt": "Restage an existing photo",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "prompt-restage",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/prompt-trio.svg",
+      "subject": "Steady character trio",
+      "purpose": "",
+      "alt": "Steady character trio",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "prompt-trio",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/prompt-evening.svg",
+      "subject": "Evening event poster",
+      "purpose": "",
+      "alt": "Evening event poster",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "prompt-evening",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/prompt-vertical.svg",
+      "subject": "Vertical feed cover",
+      "purpose": "",
+      "alt": "Vertical feed cover",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "prompt-vertical",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/nb3-own.svg",
+      "subject": "Nano Banana 3 (this site)",
+      "purpose": "",
+      "alt": "Nano Banana 3 (this site)",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "nb3-own",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/bing-image-creator.svg",
+      "subject": "Bing Image Creator",
+      "purpose": "",
+      "alt": "Bing Image Creator",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "bing-image-creator",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/midjourney.svg",
+      "subject": "Midjourney",
+      "purpose": "",
+      "alt": "Midjourney",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "midjourney",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/nanobanana3online.svg",
+      "subject": "Nano Banana 3 Online",
+      "purpose": "",
+      "alt": "Nano Banana 3 Online",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "nanobanana3online",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/trynanobanana.svg",
+      "subject": "Try Nano Banana",
+      "purpose": "",
+      "alt": "Try Nano Banana",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "trynanobanana",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
   "recipeCss": ":root{--background:#F3F1EA;--surface:#FFFFFF;--text:#1B1814;--text-dim:#6B5B12;--accent:#F2B705;--ink-on-accent:#1B1814;--edge:#8A8272;--edge-soft:#D8D3C4;--radius-card:14px;--radius-control:8px;} body{background:var(--background);color:var(--text);font-family:'Source Sans 3',system-ui,sans-serif;font-size:18px;line-height:1.55;} h1,h2,h3{font-family:'Anton','Arial Narrow',sans-serif;font-weight:400;letter-spacing:-0.01em;text-wrap:balance;} p,li,figcaption{text-wrap:pretty;} header{background:#EDEAE1;} .bench-left{background:#FAF8F2;} .tape{background:var(--accent);color:var(--ink-on-accent);} button:active{background:#060504;transform:translateY(2px);} @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important;}}",
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-  "executableCapabilityIds": [
-    "nb3-generate"
+    "executableCapabilityIds": [
+      "nb3-generate"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Anton&display=swap"
   ],
-  "authE2E": false,
-  "billingE2E": false,
-  "backendMode": "WORKER_REQUIRED"
-},
-  "fontLinks": ["https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Anton&display=swap"],
   "ogImage": "/images/nb3-first-print.png",
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-  {
-    "title": "Product",
-    "links": [
-      {
-        "label": "Generator",
-        "href": "/"
-      },
-      {
-        "label": "Pricing",
-        "href": "/pricing/"
-      },
-      {
-        "label": "Prompts",
-        "href": "/prompts/"
-      }
-    ]
-  },
-  {
-    "title": "Learn",
-    "links": [
-      {
-        "label": "What is NB3",
-        "href": "/what-is-nano-banana-3/"
-      },
-      {
-        "label": "How it works",
-        "href": "/how-it-works/"
-      },
-      {
-        "label": "NB3 vs Pro",
-        "href": "/nano-banana-3-vs-pro/"
-      },
-      {
-        "label": "NB3 vs Midjourney",
-        "href": "/nano-banana-3-vs-midjourney/"
-      },
-      {
-        "label": "Alternatives",
-        "href": "/nano-banana-3-alternatives/"
-      }
-    ]
-  },
-  {
-    "title": "Support",
-    "links": [
-      {
-        "label": "Contact",
-        "href": "/contact/"
-      },
-      {
-        "label": "Refunds",
-        "href": "/refund/"
-      },
-      {
-        "label": "Privacy",
-        "href": "/privacy/"
-      },
-      {
-        "label": "Terms",
-        "href": "/terms/"
-      },
-      {
-        "label": "Cookies",
-        "href": "/cookies/"
-      }
+    {
+      "title": "Product",
+      "links": [
+        {
+          "label": "Generator",
+          "href": "/"
+        },
+        {
+          "label": "Pricing",
+          "href": "/pricing/"
+        },
+        {
+          "label": "Prompts",
+          "href": "/prompts/"
+        }
+      ]
+    },
+    {
+      "title": "Learn",
+      "links": [
+        {
+          "label": "What is NB3",
+          "href": "/what-is-nano-banana-3/"
+        },
+        {
+          "label": "How it works",
+          "href": "/how-it-works/"
+        },
+        {
+          "label": "NB3 vs Pro",
+          "href": "/nano-banana-3-vs-pro/"
+        },
+        {
+          "label": "NB3 vs Midjourney",
+          "href": "/nano-banana-3-vs-midjourney/"
+        },
+        {
+          "label": "Alternatives",
+          "href": "/nano-banana-3-alternatives/"
+        }
+      ]
+    },
+    {
+      "title": "Support",
+      "links": [
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        },
+        {
+          "label": "Refunds",
+          "href": "/refund/"
+        },
+        {
+          "label": "Privacy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookies",
+          "href": "/cookies/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "Nano Banana 3 is an independent site run by its owner. It is not affiliated with or endorsed by Google; Nano Banana and Gemini are trademarks of Google. Images generated here carry Google's SynthID watermark and C2PA content credentials.",
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in"
     ]
   }
-],
-  "footerNote": "Nano Banana 3 is an independent site run by its owner. It is not affiliated with or endorsed by Google; Nano Banana and Gemini are trademarks of Google. Images generated here carry Google's SynthID watermark and C2PA content credentials."
 }
