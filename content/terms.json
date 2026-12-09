@@ -1,0 +1,24 @@
+{
+  "title": "Terms of Service – Nano Banana 3",
+  "description": "The rules for using Nano Banana 3: what the service does, what you may generate, and how credits and plans work.",
+  "h1": "Terms of service",
+  "heroText": "These terms cover the use of the generator and the plans sold on this site.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "service-and-use",
+      "title": "The service and how you may use it",
+      "body": "Nano Banana 3 is an independent site run by its owner. It generates images from the text prompts you write, using Google's Nano Banana 3 model. You may not use the service to create content that is illegal, that infringes someone else's rights, or that misleads people about a real person or event. You are responsible for the prompts you submit and how you use the images you download. The site is not affiliated with Google."
+    },
+    {
+      "id": "credits-and-plans",
+      "title": "Credits and plans",
+      "body": "Free use is limited as described on the [pricing page](/pricing/): 1 image a day without signing in, 30 credits a month when signed in, and paid plans beyond that. Paid credits are valid as their plan states; the [refund policy](/refund/) covers cancellations. The service is provided as is, without a guarantee of any particular result for a given prompt."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Terms of Service – Nano Banana 3"
+  }
+}

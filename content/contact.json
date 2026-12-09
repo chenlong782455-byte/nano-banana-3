@@ -1,0 +1,67 @@
+{
+  "title": "Contact – Nano Banana 3",
+  "description": "Write to the Nano Banana 3 team about plans, credits, a wrong result or a privacy request. The contact form reaches the site's owner directly.",
+  "h1": "Contact Nano Banana 3",
+  "heroText": "Nano Banana 3 is an independent site run by its owner. The form below goes straight to that owner's mailbox. Every message is read there, so write what you need in one note.",
+  "ctas": [
+    {
+      "label": "Send a message",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to write about",
+      "body": "Any question about the site, its plans or the images it generates is welcome. These are the common ones, and what to include so the message can be acted on.",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "Include the prompt you used, the aspect ratio, and what you expected to see instead. A description of the flaw in the returned image helps fix the model settings behind it."
+        },
+        {
+          "title": "Plans, credits and orders",
+          "body": "For a billing question, a payment that failed or credits that did not arrive, include the email on the order and the date you paid. The plan pages at [Pricing](/pricing/) list what each tier and credit pack includes, and the refund terms live on their own [Refund policy](/refund/) page."
+        },
+        {
+          "title": "Privacy and deletion requests",
+          "body": "Ask for your data or its deletion in the form, with the Google account you signed in with. What is stored is described on the [Privacy policy](/privacy/) page."
+        },
+        {
+          "title": "Image provenance questions",
+          "body": "Generated images carry a SynthID watermark and C2PA credentials that record how they were made. If a question is about those credentials on a file, attach the image and say where you downloaded it."
+        }
+      ]
+    },
+    {
+      "id": "what-we-cannot-help",
+      "title": "What this site cannot help with",
+      "body": "Some requests belong elsewhere, and saying so here saves you a wasted message.",
+      "items": [
+        {
+          "title": "Not a support desk for other tools",
+          "body": "Nano Banana 3 serves one model on its own site. Questions about Google's Gemini app, Midjourney or any other image generator belong with those services."
+        },
+        {
+          "title": "Rights and copyright disputes",
+          "body": "If you believe an image or a prompt infringes your rights, say so in the form with the image attached and the owner will look at it. The site cannot rule on copyright between third parties."
+        },
+        {
+          "title": "No account recovery beyond sign-in",
+          "body": "The site only signs people in with Google. If you lost access to that Google account, Google's own account recovery is the only way back in."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Contact – Nano Banana 3",
+    "url": "https://site.example/contact/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Nano Banana 3"
+    }
+  }
+}

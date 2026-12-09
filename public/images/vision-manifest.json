@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-09T03:56:06.706Z",
+  "assets": {
+    "/images/nb3-contact-sheet.png": {
+      "path": "/images/nb3-contact-sheet.png",
+      "width": 1200,
+      "height": 800,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#cac8c2",
+        "#efeee8",
+        "#a8a6a0",
+        "#cbc8bd",
+        "#d7d3c7"
+      ],
+      "contentDescription": "A dark contact sheet holding twelve small blank test frames, some with diagonal marks, beside a round loupe with a yellow handle.",
+      "subjectTags": [
+        "contact-sheet",
+        "loupe",
+        "photography",
+        "test-prints",
+        "flat-illustration"
+      ],
+      "composition": "isolated-subject",
+      "textDensity": "none",
+      "qualityScore": 85,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-09T03:56:06.706Z",
+      "sourceEtag": "33f17edea0b99a832a777d48e9d4ef71"
+    },
+    "/images/nb3-creator-desk.png": {
+      "path": "/images/nb3-creator-desk.png",
+      "width": 1200,
+      "height": 1200,
+      "orientation": "square",
+      "dominantColors": [
+        "#fdfdfb",
+        "#f3f1eb",
+        "#d9c7a7",
+        "#e3d5be",
+        "#e8decb"
+      ],
+      "contentDescription": "A brown board holding two taped polaroid prints and a sheet of ruled note lines, over a pale desk background.",
+      "subjectTags": [
+        "desk",
+        "prints",
+        "notes",
+        "taped-photos",
+        "flat-illustration"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 82,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media",
+        "decorative-texture"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-09T03:56:06.706Z",
+      "sourceEtag": "06b67b39e2b176d30a7da9fa4472adea"
+    },
+    "/images/nb3-first-print.png": {
+      "path": "/images/nb3-first-print.png",
+      "width": 1200,
+      "height": 1200,
+      "orientation": "square",
+      "dominantColors": [
+        "#fbfbf9",
+        "#e9e4d8",
+        "#f3f2eb",
+        "#f3edd7",
+        "#f2e7c5"
+      ],
+      "contentDescription": "A white polaroid-style print with an abstract beige mountain and sun shape, taped to a pale pinboard with two yellow tape strips, above a dark caption plate.",
+      "subjectTags": [
+        "print",
+        "tape",
+        "pinboard",
+        "photography",
+        "flat-illustration"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 85,
+      "suitableRoles": [
+        "section-media",
+        "gallery-media",
+        "decorative-texture"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-09T03:56:06.706Z",
+      "sourceEtag": "f471c2510c49a6ce8261a58a82e2e1fe"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-09T03:56:06.706Z"
+  }
+}

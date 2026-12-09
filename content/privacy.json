@@ -1,0 +1,24 @@
+{
+  "title": "Privacy Policy – Nano Banana 3",
+  "description": "What Nano Banana 3 collects, what is sent to Google when you generate an image, and how to ask for your data to be deleted.",
+  "h1": "Privacy policy",
+  "heroText": "This page explains what the site stores and what it sends onward when you generate an image.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-we-collect",
+      "title": "What the site collects",
+      "body": "To render an image, the prompt you write and the aspect ratio you choose are sent to the Nano Banana 3 server, which forwards the request to Google's model through the Gemini API. A generation does not stay on your device. If you sign in with Google, the site keeps the email address on your account so it can apply your free monthly credits and paid plan."
+    },
+    {
+      "id": "requests-and-choices",
+      "title": "Your requests and choices",
+      "body": "You can ask for your account and its data to be deleted at any time through the form on the [contact page](/contact/). The site uses essential cookies only to keep you signed in; the [cookie notice](/cookies/) lists them. This site is run independently by its owner and does not sell your data."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Privacy Policy – Nano Banana 3"
+  }
+}

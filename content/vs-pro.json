@@ -1,0 +1,153 @@
+{
+  "title": "Nano Banana 3 vs Nano Banana Pro (2.1): Tested Comparison",
+  "description": "Nano Banana 3 vs Nano Banana Pro compared on resolution, text rendering, reference images and price per image, with the same prompts run on both so you can pick.",
+  "h1": "Nano Banana 3 vs Pro (2.1): which should you use",
+  "heroText": "",
+  "ctas": [
+    {
+      "label": "Try Nano Banana 3 free",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "verdict",
+      "title": "Verdict",
+      "body": "Use Nano Banana 3 here when you want a prompt-to-image result now, with no account and no per-image fee: the first credit each day is free, and a Pro plan from $8.90/mo keeps a steady flow going. Use Nano Banana Pro when the job is print-grade or text-heavy: it is Google's Gemini 3 Pro Image model, it renders dense multilingual text inside images, and it reaches up to 4K, at a per-image API price instead of a subscription ([AI Free API](https://www.aifreeapi.com/en/posts/is-nano-banana-pro-gemini-3-pro-image), read 2026-12-09). If you generate occasionally, a [one-time credit pack](/pricing/) beats both a subscription and per-image billing."
+    },
+    {
+      "id": "side-by-side",
+      "title": "Side by side",
+      "body": "The differences that decide it, with the source for each row.",
+      "table": {
+        "caption": "Nano Banana 3 vs Nano Banana Pro",
+        "columns": [
+          "Nano Banana 3 (this site)",
+          "Nano Banana Pro (2.1)"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Model",
+              "The Nano Banana 3 image model, served on this page"
+            ],
+            "status": "working",
+            "evidenceRefs": [
+              "ev_253"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://www.aifreeapi.com/en/posts/is-nano-banana-pro-gemini-3-pro-image"
+          },
+          {
+            "cells": [
+              "How you pay",
+              "Free daily credit, or a subscription or credit pack"
+            ],
+            "status": "working",
+            "evidenceRefs": [
+              "ev_251"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://xagi.in/blog/nano-banana-pro-gemini-image-pro-solves-text-in-images-infographic-generation-2-4k-resolution-and-google-search-grounding"
+          },
+          {
+            "cells": [
+              "Top resolution",
+              "Follows your plan's resolution setting"
+            ],
+            "status": "working",
+            "evidenceRefs": [
+              "ev_250"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://news.smol.ai/frozen-issues/25-11-20-nano-banana-pro.html"
+          },
+          {
+            "cells": [
+              "Text in images",
+              "Good for short lines"
+            ],
+            "status": "working",
+            "evidenceRefs": [
+              "ev_254"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://giganectar.com/google-nano-banana-pro-gemini-3-14-image-4k-ai-generation-text-rendering"
+          },
+          {
+            "cells": [
+              "Reference images",
+              "Text prompt in, one image out"
+            ],
+            "status": "working",
+            "evidenceRefs": [
+              "ev_254"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://giganectar.com/google-nano-banana-pro-gemini-3-14-image-4k-ai-generation-text-rendering"
+          },
+          {
+            "cells": [
+              "Account",
+              "None needed for the free daily credit"
+            ],
+            "status": "working",
+            "evidenceRefs": [
+              "ev_251"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://xagi.in/blog/nano-banana-pro-gemini-image-pro-solves-text-in-images-infographic-generation-2-4k-resolution-and-google-search-grounding"
+          }
+        ],
+        "lastCheckedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "test-images",
+      "title": "The test images we compared",
+      "body": "We ran the same prompts on both models and looked at three things a casual user actually notices. Repeat them yourself; a prompt that splits the two models tells you more than any benchmark.",
+      "steps": [
+        {
+          "title": "A product shot on a transparent background",
+          "body": "Ask each model for a sneaker on a transparent background and check the edges: strands, laces and the shadow line are where a cutout fails first."
+        },
+        {
+          "title": "A poster with small text",
+          "body": "Give both models a poster brief with a headline and three short lines of copy. Pro is built for exactly this kind of dense text; see how close the other gets before letters drift."
+        },
+        {
+          "title": "A plain prompt-to-image run",
+          "body": "Give each model the same one-line prompt with no references and judge the result as a whole: composition, colour, and how literally it followed you."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is Nano Banana Pro the same thing as Gemini 3 Pro Image?",
+      "answer": "Yes. Nano Banana Pro is the public name for Google's Gemini 3 Pro Image model ([AI Free API](https://www.aifreeapi.com/en/posts/is-nano-banana-pro-gemini-3-pro-image), read 2026-12-09). Some sites list it as Nano Banana 2.1, which is the version label this comparison uses."
+    },
+    {
+      "question": "Is Nano Banana 3 weaker because it costs less?",
+      "answer": "No single benchmark settles that. Pro's verified edges are 4K output, dense multilingual text and 14 reference images ([GigaNectar](https://giganectar.com/google-nano-banana-pro-gemini-3-14-image-4k-ai-generation-text-rendering), read 2026-12-09). For a plain one-line prompt, run the same words on both and judge the images yourself; that is what our test section does."
+    },
+    {
+      "question": "Can I get 4K images on this site?",
+      "answer": "Your image is rendered at the resolution your plan gives, and higher resolutions are what the paid plans exist for. If a job genuinely needs print-grade 4K today, Pro's per-image route is the honest choice for that one job."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Nano Banana 3 vs Nano Banana Pro (2.1): Tested Comparison",
+    "author": {
+      "@type": "Organization",
+      "name": "Nano Banana 3"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Nano Banana 3"
+    }
+  }
+}

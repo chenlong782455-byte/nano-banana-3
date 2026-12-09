@@ -1,0 +1,16 @@
+{
+  "name": "Nano Banana 3",
+  "short_name": "Nano Banana 3",
+  "description": "Generate Nano Banana 3 images in your browser. One free image a day with no sign-up, 30 free credits a month once you sign in. No API key needed.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#f3f1ea",
+  "theme_color": "#f3f1ea",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

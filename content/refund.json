@@ -1,0 +1,24 @@
+{
+  "title": "Refund Policy – Nano Banana 3",
+  "description": "How to cancel a Nano Banana 3 plan and when a refund applies: subscriptions, credit packs and how to request one.",
+  "h1": "Refund policy",
+  "heroText": "How cancellations work, and when a payment can be refunded.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "subscriptions",
+      "title": "Subscriptions",
+      "body": "Monthly and yearly plans can be cancelled at any time through the payment provider's own subscription controls or by request through the [contact form](/contact/). Cancelling stops the next charge and keeps your plan active until the end of the period you already paid for. Credits left when the period ends do not carry over. Payments that were taken in error, or charges after you had already cancelled, are refunded in full."
+    },
+    {
+      "id": "packs-and-requests",
+      "title": "Packs and how to request a refund",
+      "body": "One-time credit packs never expire. A pack can be refunded within 14 days of purchase as long as none of its credits have been used; once credits are spent, the pack is not refundable. To request a refund, send a message through the contact form with the email address on the purchase and the date it was made. Refunds go back to the original payment method."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Refund Policy – Nano Banana 3"
+  }
+}

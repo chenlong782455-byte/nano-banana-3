@@ -1,0 +1,24 @@
+{
+  "title": "Cookie Notice – Nano Banana 3",
+  "description": "The cookies Nano Banana 3 uses, what each one does, and how to control them in your browser.",
+  "h1": "Cookie notice",
+  "heroText": "This site keeps cookies to a minimum: only what it needs to run.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "cookies-we-use",
+      "title": "What we set and why",
+      "body": "The site sets essential cookies only: one to keep you signed in after you choose to sign in with Google, and one to remember your plan and credit state between visits. Without them, sign-in and paid plans cannot work. The site does not set advertising or analytics tracking cookies."
+    },
+    {
+      "id": "controlling-cookies",
+      "title": "Controlling cookies",
+      "body": "You can clear or block cookies in your browser at any time; the site keeps working, you simply stay signed out. Questions about this notice go through the form on the [contact page](/contact/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Cookie Notice – Nano Banana 3"
+  }
+}

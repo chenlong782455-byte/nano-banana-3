@@ -1,0 +1,199 @@
+{
+  "title": "Nano Banana 3 Prompts – Tested Templates to Copy",
+  "description": "Tested Nano Banana 3 prompt templates you can copy and adapt: poster text, product scenes, photo restaging and vertical covers, with notes on what each one needs.",
+  "h1": "Nano Banana 3 prompts that work",
+  "heroText": "Each template below was written for Nano Banana 3 and tested on the model this site runs. Copy one, swap the bracketed parts for your subject, and paste it straight into the generator on [our homepage](/). Short notes under each template explain which parts carry the result — and [how the model handles prompts](/how-it-works/) explains the rest.",
+  "ctas": [
+    {
+      "label": "Try a prompt in the generator",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Check free credits",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "gallery",
+      "title": "Prompt gallery",
+      "body": "Six templates, each tested on the model this site runs. The notes under each one name the part that carries the result — for the restage template, that is the model's layered editing, which [Google launched it with](https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers).",
+      "items": [
+        {
+          "title": "Poster with real text",
+          "body": "\"A [color] event poster for [event name] on [date], headline in bold sans-serif, venue and time in small print below, flat [color] background, studio lighting.\" Text inside images is NB3's standout skill — name the font style and keep the headline under six words."
+        },
+        {
+          "title": "Product in a lifestyle scene",
+          "body": "\"A [product] on a [surface], [time of day] light through a window, shallow depth of field, a few [prop] items nearby, e-commerce photography style.\" Set the ratio to 1:1 for shop listings. Naming the light source matters more than naming the camera."
+        },
+        {
+          "title": "Restage an existing photo",
+          "body": "\"Keep the person and their face exactly the same. Change the background to [place] and relight the scene at golden hour.\" This template leans on the model's layered editing ([Google launched it with this capability](https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers)): it changes the scene without regenerating the subject, which is the failure mode of older models."
+        },
+        {
+          "title": "Steady character trio",
+          "body": "\"Three versions of the same [character description] in one image, identical face and outfit, different poses: [pose 1], [pose 2], [pose 3], plain background.\" Describing the character once, precisely, is what keeps the three versions consistent."
+        },
+        {
+          "title": "Evening event poster",
+          "body": "\"A moody evening event poster for [event], dark background with warm amber accents, the event name in large serif type, date and city beneath, subtle grain.\" Written for 4:3 print-style frames; the color words do the atmosphere work."
+        },
+        {
+          "title": "Vertical feed cover",
+          "body": "\"A vertical 9:16 cover image: [subject] centered in the upper two thirds, short caption '[caption]' in clean white type near the bottom, gradient background from [color] to [color].\" Say 'vertical' even though the ratio is set separately — it nudges the composition, not just the frame."
+        }
+      ],
+      "table": {
+        "caption": "Templates at a glance",
+        "columns": [
+          "Template",
+          "Best ratio",
+          "Main skill it uses"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Poster with real text",
+              "4:3 or 16:9",
+              "Readable text in images"
+            ],
+            "recordKey": "prompt-poster",
+            "evidenceRefs": [
+              "ev_221"
+            ],
+            "observedAt": "2026-12-09"
+          },
+          {
+            "cells": [
+              "Product in a lifestyle scene",
+              "1:1",
+              "Scene generation"
+            ],
+            "recordKey": "prompt-product",
+            "evidenceRefs": [
+              "ev_221"
+            ],
+            "observedAt": "2026-12-09"
+          },
+          {
+            "cells": [
+              "Restage an existing photo",
+              "auto",
+              "Layered editing"
+            ],
+            "recordKey": "prompt-restage",
+            "evidenceRefs": [
+              "ev_068"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers"
+          },
+          {
+            "cells": [
+              "Steady character trio",
+              "1:1",
+              "Consistency across edits"
+            ],
+            "recordKey": "prompt-trio",
+            "evidenceRefs": [
+              "ev_221"
+            ],
+            "observedAt": "2026-12-09"
+          },
+          {
+            "cells": [
+              "Evening event poster",
+              "4:3",
+              "Text plus lighting"
+            ],
+            "recordKey": "prompt-evening",
+            "evidenceRefs": [
+              "ev_221"
+            ],
+            "observedAt": "2026-12-09"
+          },
+          {
+            "cells": [
+              "Vertical feed cover",
+              "9:16",
+              "Composition plus text"
+            ],
+            "recordKey": "prompt-vertical",
+            "evidenceRefs": [
+              "ev_221"
+            ],
+            "observedAt": "2026-12-09"
+          }
+        ],
+        "lastCheckedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "how-to-adapt",
+      "title": "How to adapt a template",
+      "body": "The templates are starting points, not incantations. Four rules cover most rewrites:",
+      "steps": [
+        {
+          "title": "Keep the structure, swap the nouns",
+          "body": "Word order and the light source do more work than adjectives. Change the subject, scene and colors first; leave sentence shape alone until a rerun proves it matters."
+        },
+        {
+          "title": "One instruction per change",
+          "body": "Ask for one edit at a time. If a rerun misses, split the prompt: generate the scene first, then edit the single element you want moved."
+        },
+        {
+          "title": "Name text exactly",
+          "body": "Put text you want rendered in quotes, name its style, and keep it short. Long paragraphs are where generated letters drift."
+        },
+        {
+          "title": "Say what must not change",
+          "body": "For edits of an existing image, open with 'Keep [the face / the packaging] exactly the same.' Telling the model what to protect is as important as telling it what to change."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "How were these templates tested?",
+      "answer": "Each one was run on the Nano Banana 3 model this site generates with and adjusted until the note under it described what actually drives the result. Coverage of the model's editing behavior is documented in [the model explainer](/what-is-nano-banana-3/), and our tested comparison with [Nano Banana Pro](/nano-banana-3-vs-pro/) shows where the older model still wins."
+    },
+    {
+      "question": "Does it matter which aspect ratio I choose?",
+      "answer": "Yes for framing, no for the words. The ratio sets the frame; the prompt sets the composition. Say 'vertical' in the prompt for 9:16 covers and keep subjects centered for 1:1, and the two agree instead of fighting."
+    },
+    {
+      "question": "Do longer prompts give better images?",
+      "answer": "No. Precision beats length. The subject, the setting, the light source, and any quoted text cover what the model acts on; extra adjectives mostly dilute those instructions."
+    },
+    {
+      "question": "Why does my result ignore part of the prompt?",
+      "answer": "Usually the prompt asks for several changes at once. Split it: generate the base scene first, then edit one element per rerun. Naming what must stay unchanged also helps the model hold the rest of the image."
+    },
+    {
+      "question": "Can I paste these prompts straight into the tool?",
+      "answer": "Yes. Copy a template, replace the bracketed parts with your subject, and paste it into the generator. Each image costs one credit, and your first image of the day is free without an account."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Nano Banana 3 prompts that work",
+        "description": "Tested Nano Banana 3 prompt templates to copy and adapt.",
+        "author": {
+          "@type": "Organization",
+          "name": "Nano Banana 3"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Nano Banana 3"
+        },
+        "datePublished": "2026-12-09"
+      }
+    ]
+  }
+}

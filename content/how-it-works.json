@@ -1,0 +1,98 @@
+{
+  "title": "How to Use Nano Banana 3: Model, Input and Workflow",
+  "description": "See what happens when you generate an image with Nano Banana 3: your prompt and aspect ratio in, a finished watermarked picture out, explained step by step.",
+  "h1": "How Nano Banana 3 works",
+  "heroText": "You type what you want to see, pick an aspect ratio, and Nano Banana 3 renders one image for you to preview and download. Nothing else is required: no sign-up, no software to install.",
+  "ctas": [
+    {
+      "label": "Generate an image now",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Copy tested prompts",
+      "href": "/prompts/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "answer",
+      "title": "The short answer",
+      "body": "Nano Banana 3 is Google's image generation model, and this site gives it one job: turn a text prompt into a finished picture. You write a description of the image you want, choose the aspect ratio, and the site's server sends that request to the model through the Gemini API. Seconds later you get one rendered image to preview and download. You can try it free without an account: every visitor gets 1 image a day. To use it, open the [generator](/) and type your first prompt. If you are not sure what to write, the [prompt templates](/prompts/) page has tested examples you can copy and change.",
+      "steps": [
+        {
+          "title": "Write your prompt",
+          "body": "Describe the subject, the style and the details you care about. Plain English works; long technical wording does not make a better picture."
+        },
+        {
+          "title": "Choose the aspect ratio",
+          "body": "Pick the shape the image should come out in before you generate, so the composition fits where you will use it."
+        },
+        {
+          "title": "Generate and download",
+          "body": "The model returns one image. Preview it, download it, or change your prompt and try again."
+        }
+      ]
+    },
+    {
+      "id": "pipeline",
+      "title": "What happens between your prompt and the picture",
+      "body": "Each request follows the same path. Your prompt and chosen aspect ratio are sent to this site's server, which calls the model and returns a single rendered image to your browser. The steps below name what happens at each stage.",
+      "steps": [
+        {
+          "title": "1. Your prompt leaves your browser",
+          "body": "When you press generate, the text you wrote and the aspect ratio you picked are sent to the Nano Banana 3 server."
+        },
+        {
+          "title": "2. The server calls the model",
+          "body": "The server forwards the request to the Nano Banana 3 model through Google's Gemini API. The model is hosted by Google; this site does not run or modify it."
+        },
+        {
+          "title": "3. The model renders one image",
+          "body": "Nano Banana 3 turns the prompt into a picture at the shape you chose. Generation usually finishes in a few seconds."
+        },
+        {
+          "title": "4. You preview and download",
+          "body": "The finished image appears on the page. You can download it, or rewrite the prompt and generate again. Each generation uses one credit."
+        }
+      ]
+    },
+    {
+      "id": "watermark-and-privacy",
+      "title": "Watermarks and what happens to your input",
+      "body": "Every image Nano Banana 3 produces carries an invisible SynthID watermark, Google's way of marking content as AI-generated without changing how the picture looks, so a downloaded file can be identified as machine-made even after edits or screenshots. Alongside the watermark, generated output can carry C2PA credentials, a content-provenance standard that records where a file came from. On privacy: to generate anything, the prompt you write is sent to this site's server and then to Google's API, so a request does not stay on your device. Read the details in the [privacy policy](/privacy/). If you want the background on the model itself, see [what Nano Banana 3 is](/what-is-nano-banana-3/)."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Do I need an account to generate an image?",
+      "answer": "No. You can generate 1 image a day without signing in. If you need more, signing in with Google gives you 30 credits a month free, and paid plans add more on top. The [pricing page](/pricing/) lists every option."
+    },
+    {
+      "question": "What is Nano Banana 3, in one sentence?",
+      "answer": "It is Google's text-to-image model, the newest in the Nano Banana family, and this site is an independent interface for it. The full background is on the [explainer page](/what-is-nano-banana-3/)."
+    },
+    {
+      "question": "What happens when my daily image is used up?",
+      "answer": "The tool tells you plainly instead of failing silently: you can sign in for the free monthly credits or upgrade. Nothing is generated once the allowance is spent."
+    },
+    {
+      "question": "Where can I find good prompts to start from?",
+      "answer": "The [prompts page](/prompts/) has tested templates for portraits, product shots and illustrations. Copy one, swap in your subject, and generate."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "How Nano Banana 3 works",
+    "author": {
+      "@type": "Organization",
+      "name": "Nano Banana 3"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Nano Banana 3"
+    }
+  }
+}

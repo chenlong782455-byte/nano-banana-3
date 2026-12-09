@@ -1,0 +1,214 @@
+{
+  "title": "Nano Banana 3 – Free No-Signup AI Image Generator",
+  "description": "Generate images with Nano Banana 3 free in your browser. No sign-up for your first image, pick an aspect ratio, and download the result.",
+  "h1": "Generate images with Nano Banana 3",
+  "heroText": "Nano Banana 3 is Google's newest image model, released 2026-12-08. This page runs it for you: type a prompt, choose an aspect ratio, and get one rendered image to preview and download. Your first image each day is free and needs no account — no API key, no subscription, nothing to install.",
+  "ctas": [
+    {
+      "label": "Generate an image now",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See plans and credits",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "facts",
+      "title": "Nano Banana 3 in facts",
+      "body": "Checked against Google's launch coverage ([TechCrunch, 2026-12-08](https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers), [PCMag](https://www.pcmag.com/news/nano-banana-3-is-here-with-precise-editing-controls-for-objects-layers)) and the model's published API listing, last reviewed 2026-12-09.",
+      "table": {
+        "caption": "Nano Banana 3 model facts",
+        "columns": [
+          "Fact",
+          "Detail",
+          "Status"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Release date",
+              "Launched by Google on 2026-12-08, less than a year after Nano Banana 2",
+              "working"
+            ],
+            "recordKey": "nb3-release-date",
+            "evidenceRefs": [
+              "ev_068"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers"
+          },
+          {
+            "cells": [
+              "Layered editing",
+              "Splits a scene into layers and edits one object without regenerating the rest of the image",
+              "working"
+            ],
+            "recordKey": "nb3-layered-editing",
+            "evidenceRefs": [
+              "ev_068",
+              "ev_067"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers"
+          },
+          {
+            "cells": [
+              "Spatial understanding",
+              "Google says the model understands what is where in an image, so targeted prompts change only the target",
+              "working"
+            ],
+            "recordKey": "nb3-spatial",
+            "evidenceRefs": [
+              "ev_067"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://www.pcmag.com/news/nano-banana-3-is-here-with-precise-editing-controls-for-objects-layers"
+          },
+          {
+            "cells": [
+              "Aspect ratios",
+              "auto, 1:1, 16:9, 9:16, 4:3, 3:4",
+              "working"
+            ],
+            "recordKey": "nb3-aspect-ratios",
+            "evidenceRefs": [
+              "ev_221"
+            ],
+            "observedAt": "2026-12-09"
+          },
+          {
+            "cells": [
+              "Provenance",
+              "Every generated image carries Google's invisible SynthID watermark and C2PA content credentials",
+              "working"
+            ],
+            "recordKey": "nb3-synthid",
+            "evidenceRefs": [
+              "ev_221"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://support.google.com/gemini/thread/415574967/is-it-okay-to-remove-or-crop-out-the-watermark-on-nano-banana-generated-images?hl=en"
+          }
+        ],
+        "lastCheckedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "how-it-works",
+      "title": "How it works",
+      "body": "Three steps, one screen. The generation runs on Google's Gemini API on this site's server, so the model you get is the real one — not a lookalike. [How the pipeline handles your prompt](/how-it-works/) is explained in detail on its own page.",
+      "steps": [
+        {
+          "title": "Write your prompt",
+          "body": "Describe the image you want in plain English. Specifics help: the subject, the setting, the lighting, and any text you want rendered inside the image."
+        },
+        {
+          "title": "Pick an aspect ratio",
+          "body": "Choose auto, 1:1, 16:9, 9:16, 4:3 or 3:4. Square suits feed posts, 16:9 suits banners and slides, 9:16 suits Reels and Shorts covers."
+        },
+        {
+          "title": "Generate and download",
+          "body": "One rendered image comes back for preview. Download it, or change the prompt and aspect ratio and run it again."
+        }
+      ]
+    },
+    {
+      "id": "examples",
+      "title": "What you can make",
+      "body": "The model is strongest where older models fail: readable text inside the picture, and edits that keep everything else untouched. A few jobs visitors use it for:",
+      "items": [
+        {
+          "title": "Posters and event graphics",
+          "body": "Headlines, dates and small print that actually come out spelled correctly, ready for a flyer or a social post."
+        },
+        {
+          "title": "Product and storefront shots",
+          "body": "Place a product in a new scene — a lifestyle background, a seasonal setup — without reshooting it."
+        },
+        {
+          "title": "Restaging a photo",
+          "body": "Move one object, relight a scene at golden hour, or swap a background while faces and packaging stay steady."
+        },
+        {
+          "title": "Post covers and thumbnails",
+          "body": "Square, vertical or wide frames with a subject and a short caption, sized for the feed you post to."
+        }
+      ]
+    },
+    {
+      "id": "start",
+      "title": "Try it while the page is open",
+      "body": "The tool at the top of this page is live: your first image today is free, with no sign-up."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Do the images have a watermark?",
+      "answer": "There is no visible mark on your downloads, but every image Google's model generates carries an invisible SynthID watermark and C2PA content credentials, and [Google's own guidance](https://support.google.com/gemini/thread/415574967/is-it-okay-to-remove-or-crop-out-the-watermark-on-nano-banana-generated-images?hl=en) asks you not to remove the watermark or misrepresent AI output as purely human work."
+    },
+    {
+      "question": "Is it really free, and what do I get without an account?",
+      "answer": "Yes. Without signing in you can generate 1 image a day. When that daily image is used, you can sign in with Google for 30 free credits a month. Sign-in is never required for your first use."
+    },
+    {
+      "question": "What happens when my credits run out?",
+      "answer": "The tool tells you plainly that your allowance is used — it never returns a fake result. Your next step is signing in for the monthly free credits, or upgrading to Pro at $8.90 a month for 60 credits. See [plans and credits](/pricing/) for every option."
+    },
+    {
+      "question": "Do I need an API key or a Gemini subscription?",
+      "answer": "No. This site supplies the model through its own Google Gemini API access. You bring only a prompt — the cost and the key handling stay on our side."
+    },
+    {
+      "question": "Is this site run by Google?",
+      "answer": "No. Nano Banana 3 is an independent site run by its owner. It is not affiliated with, endorsed by, or connected to Google. The name refers to Google's image model so you can find and use it."
+    },
+    {
+      "question": "Who owns the images I generate?",
+      "answer": "Google's terms give users ownership of their model outputs, so what you generate here is yours to use, including commercially. The provenance credentials stay in the file, which is what honest commercial use expects."
+    },
+    {
+      "question": "How is this different from Nano Banana Pro or Midjourney?",
+      "answer": "They are different models with different strengths. [What Nano Banana 3 is](/what-is-nano-banana-3/) covers the model itself, and our tested comparison with [Nano Banana Pro](/nano-banana-3-vs-pro/) shows where each one wins."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Nano Banana 3",
+        "applicationCategory": "DesignApplication",
+        "operatingSystem": "Web",
+        "description": "Free no-signup web tool that generates images with Google's Nano Banana 3 model from a text prompt and an aspect ratio.",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Free",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro",
+            "price": "8.90",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Studio",
+            "price": "19.90",
+            "priceCurrency": "USD"
+          }
+        ],
+        "publisher": {
+          "@type": "Organization",
+          "name": "Nano Banana 3"
+        }
+      }
+    ]
+  }
+}

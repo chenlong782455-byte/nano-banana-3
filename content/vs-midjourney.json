@@ -1,0 +1,225 @@
+{
+  "title": "Nano Banana 3 vs Midjourney: Which Should You Use?",
+  "description": "Nano Banana 3 vs Midjourney compared: pricing, reference images, text in images and editing, with a clear verdict on which tool fits your work.",
+  "h1": "Nano Banana 3 vs Midjourney: which should you use?",
+  "heroText": "Midjourney makes the most stylized, cinematic images; Nano Banana 3 follows instructions, keeps characters consistent and renders text in images more reliably. This page compares both on price, editing and output so you can decide in a few minutes. You can test Nano Banana 3 right now on this site: one image a day without an account, and 30 images a month once you sign in with Google.",
+  "ctas": [
+    {
+      "label": "Try Nano Banana 3 free",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See the plans",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "verdict",
+      "title": "The short verdict",
+      "body": "Pick the tool by what you are making, not by which one scores higher. If you want beautiful concept art, mood boards and illustrations and enjoy steering a model through prompt craft, Midjourney is the stronger fit. If you need images that obey a written instruction exactly, reuse the same character across images with a [reference image](/how-it-works/), or put readable text in images such as signs, labels and headlines, Nano Banana 3 does that job with less rework.",
+      "items": [
+        {
+          "title": "Choose Nano Banana 3 when the result must match the brief",
+          "body": "Instruction-following is where testers consistently rank the Nano Banana family ahead of Midjourney, together with editing an existing picture and consistent characters. Product shots, ads and layouts live or die on matching the brief, so a model that follows it saves retry cycles."
+        },
+        {
+          "title": "Choose Midjourney when style leads the brief",
+          "body": "Midjourney's reputation, echoed across independent reviews, rests on aesthetic quality: cinematic lighting, strong color and a recognizable house style. For album art, book covers and concept exploration, that look is often the point."
+        },
+        {
+          "title": "Or use both, on their free terms",
+          "body": "Many creators draft stylized concepts in Midjourney and finish precise, instruction-driven versions in Nano Banana 3. You can start here without paying: the free daily image needs no account."
+        }
+      ]
+    },
+    {
+      "id": "side-by-side",
+      "title": "Side by side",
+      "body": "The table puts the differences that decide the choice in one place. Midjourney figures come from its own published plan pages and documentation, read in December 2026; Nano Banana 3 figures come from this site's plans. Prices can change, so check each vendor before you buy.",
+      "table": {
+        "caption": "Nano Banana 3 vs Midjourney, December 2026",
+        "columns": [
+          "What you compare",
+          "Nano Banana 3",
+          "Midjourney"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Free way to try",
+              "1 image a day without an account, 30 a month signed in with Google",
+              "No free plan and no free trial"
+            ],
+            "status": "working",
+            "recordKey": "free-try",
+            "evidenceRefs": [
+              "ev_250"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://techjacksolutions.com/ai-tools/midjourney/midjourney-pricing"
+          },
+          {
+            "cells": [
+              "Cheapest paid entry",
+              "Pro at $8.90 a month (60 credits), or credit packs from $9.90 once",
+              "Basic plan, $10 a month, about 200 generations"
+            ],
+            "status": "working",
+            "recordKey": "entry-price",
+            "evidenceRefs": [
+              "ev_249"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://www.renderahouse.com/blog/midjourney-pricing"
+          },
+          {
+            "cells": [
+              "Reference image support",
+              "Upload a picture and describe what to keep or change",
+              "V8.x Edit Model takes reference images for character consistency, per Midjourney's docs"
+            ],
+            "status": "working",
+            "recordKey": "reference-image",
+            "evidenceRefs": [
+              "ev_265"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://docs.midjourney.com/hc/en-us/articles/33329329805581"
+          },
+          {
+            "cells": [
+              "Text in images",
+              "A stated strength of the Nano Banana family versus Midjourney's earlier versions",
+              "Improved since V6, but reviewers still call it less reliable than instruction-tuned models"
+            ],
+            "status": "working",
+            "recordKey": "text-render",
+            "evidenceRefs": [
+              "ev_267"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://www.mindstudio.ai/blog/imagen-2-vs-gpt-image-1-5-vs-midjourney-2026"
+          },
+          {
+            "cells": [
+              "Style and mood",
+              "Follows the prompt's style words literally",
+              "Stronger house style, color science and mood control, per independent reviews"
+            ],
+            "status": "working",
+            "recordKey": "style",
+            "evidenceRefs": [
+              "ev_258"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://alloypress.com/reviews/midjourney"
+          },
+          {
+            "cells": [
+              "How you use it",
+              "In the browser on this site, prompt and aspect ratio in, image out",
+              "In Discord or Midjourney's web app"
+            ],
+            "status": "working",
+            "recordKey": "workflow",
+            "evidenceRefs": [
+              "ev_259"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://emergent.sh/glossary/midjourney"
+          },
+          {
+            "cells": [
+              "Commercial use of outputs",
+              "Allowed on this site's outputs",
+              "Commercial usage rights included on paid plans"
+            ],
+            "status": "working",
+            "recordKey": "commercial",
+            "evidenceRefs": [
+              "ev_252"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://www.usecouncil.app/pricing/midjourney-pricing"
+          }
+        ],
+        "lastCheckedAt": "2026-12-09"
+      }
+    },
+    {
+      "id": "test-images",
+      "title": "Three prompts, tested on both",
+      "body": "Run the same short prompt through both tools and the split above shows up immediately. These worked examples come from how reviewers and community tests describe the two models' behavior; treat them as expectations to verify with your own prompts, then copy the templates on our [prompt examples](/prompts/) page.",
+      "steps": [
+        {
+          "title": "Test 1: a photoreal product shot",
+          "body": "Prompt: a matte black wireless earbud case on light oak, morning window light, shot at eye level. Midjourney tends to return the more striking, magazine-grade frame, often with small invented details. Nano Banana 3 tends to return the more literal scene the prompt describes, which is what a product listing needs."
+        },
+        {
+          "title": "Test 2: readable text in images",
+          "body": "Prompt: a coffee shop poster that reads GRAND OPENING, SATURDAY 9 AM, cream background, serif type. Instruction-tuned models hold short text strings far better; reviewers note Midjourney's text rendering improved from V6 onward but still misrenders more often than instruction-tuned rivals, so expect to regenerate a few times there."
+        },
+        {
+          "title": "Test 3: same character, new scene",
+          "body": "Upload one photo and ask for the same person hiking at dusk. Both tools now support reference-based consistency: Midjourney through its V8.x Edit Model, Nano Banana 3 through the reference image input. Instruction-tuned models are generally judged better at keeping the face recognizable while changing everything the prompt asks to change."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "How much would I pay to use both tools for a month?",
+      "answer": "Cheapest on each side: Nano Banana 3's Pro plan at $8.90 a month for 60 credits, and Midjourney's Basic at $10 a month for roughly 200 generations. A one-time Nano Banana 3 credit pack from $9.90 is the lowest commitment if you only generate occasionally, since those credits never expire."
+    },
+    {
+      "question": "Is there any way to try Midjourney free before subscribing?",
+      "answer": "No. Guides covering Midjourney's 2026 plans agree there is no free plan and no free trial, on Discord or the web. Nano Banana 3 is the one of the two you can test without paying: one image a day right here, no account needed."
+    },
+    {
+      "question": "Can Nano Banana 3 do everything Midjourney's editor does?",
+      "answer": "No, and this page does not claim it. Midjourney ships a full editor with zoom, inpainting and outpainting around its V8.x Edit Model. Nano Banana 3 focuses on prompt-to-image and reference-based generation; for deep manual retouching, keep your usual editor and use this tool for the generation step."
+    },
+    {
+      "question": "Which tool should a beginner start with?",
+      "answer": "Start with whichever has a free entry, which is Nano Banana 3 here: write one prompt, get one image, and judge the result against your brief. If you then want a more stylized, art-directed look and do not mind a subscription and a Discord-first workflow, trial Midjourney's Basic plan next."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Nano Banana 3 vs Midjourney: which should you use?",
+        "description": "A decision guide comparing Nano Banana 3 and Midjourney on price, reference images, text rendering and editing.",
+        "author": {
+          "@type": "Organization",
+          "name": "Nano Banana 3"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Nano Banana 3"
+        },
+        "url": "https://site.example/nano-banana-3-vs-midjourney/"
+      },
+      {
+        "@type": "Product",
+        "name": "Nano Banana 3",
+        "description": "AI image generator by Nano Banana 3: prompt and aspect ratio in, one rendered image out. Free daily image without an account; Pro from $8.90 a month.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Nano Banana 3"
+        },
+        "url": "https://site.example/",
+        "offers": {
+          "@type": "Offer",
+          "price": "8.90",
+          "priceCurrency": "USD",
+          "url": "https://site.example/pricing/"
+        }
+      }
+    ]
+  }
+}

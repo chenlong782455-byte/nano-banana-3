@@ -1,0 +1,229 @@
+{
+  "title": "What Is Nano Banana 3? The Image Model Explained",
+  "description": "Nano Banana 3 is Google DeepMind's newest image model, released December 2026. What it does, where to try it free, and how it differs from Nano Banana Pro.",
+  "h1": "What is Nano Banana 3?",
+  "heroText": "Nano Banana 3 is Google DeepMind's latest image model, announced in December 2026. This page explains what it does and how you can try it on this site free — no sign-up for your first image.",
+  "ctas": [
+    {
+      "label": "Generate an image free",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See tested prompts",
+      "href": "/prompts/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "answer",
+      "title": "Nano Banana 3 in one answer",
+      "body": "Nano Banana 3 is Google DeepMind's newest image generation model, introduced in December 2026. DeepMind's own announcement describes it as bringing precise creative control to your images, and its models page lists the Nano Banana family under one line: create and edit detailed images.",
+      "items": [
+        {
+          "title": "Made by Google DeepMind",
+          "body": "Google DeepMind announced Nano Banana 3 in December 2026. Its own news post describes the release as bringing precise creative control to your images."
+        },
+        {
+          "title": "Text to image, in one step",
+          "body": "You write a prompt describing the picture you want, choose an aspect ratio, and get one rendered image back. No layers, no canvas, no manual retouching."
+        },
+        {
+          "title": "Editing lives in the same family",
+          "body": "DeepMind lists Nano Banana on its models page under one line: create and edit detailed images. The family covers image editing as well as generation from text."
+        },
+        {
+          "title": "How to try it here",
+          "body": "This site runs Nano Banana 3 in a browser tool. Your first image each day costs nothing and needs no account — [try it on the home page](/), a free trial you can repeat every day, not a countdown."
+        }
+      ]
+    },
+    {
+      "id": "capabilities",
+      "title": "What Nano Banana 3 can do",
+      "body": "Nano Banana 3 is a text-to-image model with image editing built into the same family. Here is what that means for the pictures you ask it for.",
+      "items": [
+        {
+          "title": "Precise creative control",
+          "body": "DeepMind's announcement leads with control: the model is built to follow specific instructions about subject, style and composition instead of approximating them."
+        },
+        {
+          "title": "Detailed images",
+          "body": "The model generates detailed images from plain-language prompts, so you describe what you want the way you would explain it to a person."
+        },
+        {
+          "title": "Image editing",
+          "body": "Generation and editing share one family. DeepMind's models page lists Nano Banana as create and edit detailed images, so refinements use the same model that made the first version."
+        },
+        {
+          "title": "Aspect ratio out of the box",
+          "body": "Every image here is rendered at the aspect ratio you pick, so a wide banner and a square post come from the same prompt without cropping afterwards."
+        },
+        {
+          "title": "How this site uses it",
+          "body": "You give the tool a prompt and pick an aspect ratio. It returns one rendered Nano Banana 3 image you can preview and download. The [how it works page](/how-it-works/) explains each step in detail."
+        }
+      ]
+    },
+    {
+      "id": "status",
+      "title": "Status and where to use it",
+      "body": "Nano Banana 3 is new: DeepMind announced it in December 2026. Here is where the model can actually be used today, checked against each source on the date given.",
+      "table": {
+        "caption": "Where Nano Banana 3 is available",
+        "columns": [
+          "Where",
+          "What you get",
+          "Source"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "This site",
+              "One free image a day, no sign-up",
+              "Nano Banana 3 (this site)"
+            ],
+            "status": "working",
+            "recordKey": "nb3-this-site",
+            "observedAt": "2026-12-09"
+          },
+          {
+            "cells": [
+              "Google DeepMind",
+              "Official announcement and model listing, December 2026",
+              "deepmind.google"
+            ],
+            "status": "working",
+            "recordKey": "nb3-deepmind-announcement",
+            "evidenceRefs": [
+              "ev_163"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://deepmind.google/"
+          },
+          {
+            "cells": [
+              "Nano Banana family",
+              "Listed by DeepMind as create and edit detailed images",
+              "deepmind.google"
+            ],
+            "status": "working",
+            "recordKey": "nb3-family-listing",
+            "evidenceRefs": [
+              "ev_163"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://deepmind.google/"
+          },
+          {
+            "cells": [
+              "Third-party API access",
+              "API resellers advertise per-image pricing, details vary by provider",
+              "cursor-ide.com"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "nb3-api-access",
+            "evidenceRefs": [
+              "ev_166"
+            ],
+            "observedAt": "2026-12-09",
+            "sourceUrl": "https://cursor-ide.com/pricing"
+          }
+        ],
+        "lastCheckedAt": "2026-12-09"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is Nano Banana 3 made by Google?",
+      "answer": "Yes. Google DeepMind announced Nano Banana 3 in December 2026, and its announcement describes the model as bringing precise creative control to your images. This site is independent and has no affiliation with Google or DeepMind."
+    },
+    {
+      "question": "Is there a free trial?",
+      "answer": "Here, yes, and it is not a limited trial period. You can generate one image a day without signing up. Once you sign in with Google you get 30 credits a month, and the Pro plan has a $4.90 first month for new customers."
+    },
+    {
+      "question": "How is Nano Banana 3 different from Nano Banana Pro?",
+      "answer": "Nano Banana Pro is the earlier model in the same Gemini image family, and it remains available with higher resolution options. Nano Banana 3 is the newer release, focused on precise creative control. The full side-by-side is on our [Nano Banana 3 vs Nano Banana Pro](/nano-banana-3-vs-pro/) page."
+    },
+    {
+      "question": "How do I write a good Nano Banana 3 prompt?",
+      "answer": "Name the subject, the setting, the light and the style, and keep instructions in plain language. Our [tested prompts](/prompts/) are templates you can copy, and the [how it works page](/how-it-works/) explains what the model does with each part of your prompt."
+    },
+    {
+      "question": "Who runs this website?",
+      "answer": "Nano Banana 3 is an independent site run by its owner. Every image you generate is processed on the site's server using the Nano Banana 3 model; the site is not part of Google."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "What is Nano Banana 3? The image model explained",
+        "description": "What Nano Banana 3 does, who makes it, and how to try it free.",
+        "author": {
+          "@type": "Organization",
+          "name": "Nano Banana 3"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Nano Banana 3"
+        },
+        "about": {
+          "@type": "SoftwareApplication",
+          "name": "Nano Banana 3",
+          "applicationCategory": "MultimediaApplication",
+          "operatingSystem": "Web"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is Nano Banana 3 made by Google?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Google DeepMind announced Nano Banana 3 in December 2026, and its announcement describes the model as bringing precise creative control to your images. This site is independent and has no affiliation with Google or DeepMind."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is there a free trial?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Here, yes, and it is not a limited trial period. You can generate one image a day without signing up. Once you sign in with Google you get 30 credits a month, and the Pro plan has a $4.90 first month for new customers."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is Nano Banana 3 different from Nano Banana Pro?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nano Banana Pro is the earlier model in the same Gemini image family, and it remains available with higher resolution options. Nano Banana 3 is the newer release, focused on precise creative control."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I write a good Nano Banana 3 prompt?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Name the subject, the setting, the light and the style, and keep instructions in plain language. Our prompts page has templates you can copy, and the how it works page explains what the model does with each part of your prompt."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who runs this website?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nano Banana 3 is an independent site run by its owner. Every image you generate is processed on the site's server using the Nano Banana 3 model; the site is not part of Google."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
